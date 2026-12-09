@@ -11,23 +11,18 @@
       ],
       "kanaJa": "えーあいあのてーたー",
       "emoji": "🏷️",
-      "summaryJa": "AIに正解を教えるために、画像の中身を一枚ずつ説明する。",
-      "descriptionJa": "AIの学習に使う「教師データ」を作る職。画像に写るものを枠で囲んだり、文章にラベルを付けたりして、AIが判断するための材料を用意する。報酬は時給800〜1,800円程度が中心で、未経験者は1,000円前後から、専門知識や多言語の評価案件では2,000円超もある。在宅・業務委託の副業として始めやすく、ガイドラインの読解力と正確さが評価される。生成AIの拡大で需要は増加傾向にある。",
-      "surpriseJa": "AIが正確に判断できるのは、大量の教師データを人が手作業で作ったから。画像の中身を説明するアノテーションは、単純だがAIの精度を左右する仕事になる。",
-      "aDayJa": "自宅で案件を選び、ガイドラインを読み込んでから作業を始める。画像の囲みや文章の評価を一定数こなし、品質チェックを受けて修正する。合間に新しい案件を探し、評価が上がれば高単価案件に応募する。",
-      "howToBecomeJa": "クラウドワークス・ランサーズなどのクラウドソーシングや、データアノテーション専門企業の募集から始める。特別な資格は不要で、PCと日本語の読解力があれば参入できる。実績を積んで評価を上げると高単価案件に進める。",
+      "summaryJa": "AIの学習や評価に使うデータを、人の判断で整える。",
+      "descriptionJa": "画像の物体に枠を付ける、文章を基準に沿って分類するなど、AIの学習・評価に使うデータを整える仕事。生成AIの回答を評価する案件では、指示への適合や回答の比較など、単純なラベル付けとは異なる判断が求められる。NEC VALWAYのように自社の従業員がセキュアな拠点で作業し、管理者が品質を確認する事業形態もある。在宅や業務委託が前提の職業ではない。報酬の全国的な相場は、ここで参照した資料からは確認できない。応募時には雇用か業務委託か、作業場所、検査・修正の扱い、報酬の計算方法を比較したい。",
+      "surpriseJa": "同じ画像でも、隠れた物体をどこまで囲むかは作業仕様によって変わる。個人の感覚で正解を決めるのではなく、判断が割れる例を確認し、基準を揃えることがデータ品質につながる。",
+      "aDayJa": "作業例：指定されたガイドラインとサンプルを確認し、画像の枠付けや文章の分類を行う。判断に迷う例は管理者や依頼者へ確認し、検査で指摘された箇所を修正する。拠点勤務の場合は指定環境で作業し、在宅案件ではデータ持ち出しや作業環境の条件を確認する。案件によって工程や勤務時間は異なる。",
+      "howToBecomeJa": "求人と業務委託の募集を分けて探す。雇用なら勤務場所・労働時間・適用される最低賃金を確認する。委託なら、例えば1件単価の案件で検査や差戻しへの対応が報酬に含まれるか、支払期日や業務範囲を確認する。フリーランス法の対象取引では取引条件の明示を受ける。契約名が委託でも労働者性は実態により判断される。画像の枠付けと生成AI回答の評価では必要な技能が異なるため、募集ごとに試験・言語・専門知識の要件を確認する。",
       "tags": [
         "setting.desk",
         "subject.data",
         "subject.text",
-        "subject.light",
         "action.sort",
         "action.record",
-        "action.diagnose",
-        "sense.color",
-        "sense.stillness",
-        "condition.freelance",
-        "condition.solo",
+        "temperament.detail",
         "temperament.repeatable",
         "temperament.quiet-pride",
         "industry.it"
@@ -37,15 +32,27 @@
       "lifecycle": "emerging",
       "sources": [
         {
-          "titleJa": "総務省 AI社会",
-          "url": "https://www.soumu.go.jp/"
+          "titleJa": "NEC VALWAY AIアノテーション（作業環境・品質管理）",
+          "url": "https://www.necvw.co.jp/ja/bpo-service/annotation/index.html"
         },
         {
-          "titleJa": "厚生労働省 職業情報提供サイトjob tag",
-          "url": "https://shigoto.mhlw.go.jp/"
+          "titleJa": "ソフトバンク TASUKI Annotation（作業例・品質管理）",
+          "url": "https://www.softbank.jp/business/service/ai/tasuki-annotation/"
+        },
+        {
+          "titleJa": "厚生労働省 最低賃金制度の概要",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/chingin/newpage_43875.html"
+        },
+        {
+          "titleJa": "厚生労働省 フリーランスと労働者性",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/zaitaku/index_00002.html"
+        },
+        {
+          "titleJa": "公正取引委員会 フリーランス法特設サイト",
+          "url": "https://www.jftc.go.jp/freelancelaw_2024/"
         }
       ],
-      "updatedAt": "2026-09-04"
+      "updatedAt": "2026-12-09"
     },
     {
       "slug": "data-center-technician",
