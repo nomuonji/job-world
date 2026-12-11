@@ -9,11 +9,18 @@ import {
 } from "@/lib/data";
 import { toWorldNodes } from "@/lib/view";
 import { WorldAtlas } from "@/components/WorldAtlas";
+import { JsonLd } from "@/components/JsonLd";
+import { homeGraph } from "@/lib/schema";
 import { SITE_URL } from "./layout";
 
+// ページ側で openGraph を指定すると layout の openGraph は置き換わる（deep merge されない）。
+// そのため images を書かないとトップだけ og:image が消える（2026-10-27 に実測）。
 export const metadata: Metadata = {
   alternates: { canonical: SITE_URL },
-  openGraph: { url: SITE_URL },
+  openGraph: {
+    url: SITE_URL,
+    images: [{ url: "/og/default.png", width: 1200, height: 630 }],
+  },
 };
 
 export default function Home() {
@@ -28,6 +35,7 @@ export default function Home() {
 
   return (
     <div className="explorer-atlas-home">
+      <JsonLd data={homeGraph()} />
       <section className="atlas-relaunch-cover" aria-labelledby="explorer-cover-title">
         <div className="atlas-relaunch-topline">
           <span>SHIGOTO ATLAS — EXPLORING WORK</span>
@@ -69,6 +77,16 @@ export default function Home() {
         </nav>
       </section>
 
+      <section className="mx-auto max-w-5xl px-4 py-10" aria-labelledby="guides-entry">
+        <h2 id="guides-entry" className="text-2xl font-bold">仕事内容と職業の種類を、疑問から調べる</h2>
+        <p className="mt-2 leading-8">150の仕事を辿れる職業図鑑。現場や進路を比べるガイドも用意しています。</p>
+        <ul className="mt-4 grid gap-3 md:grid-cols-3">
+          <li><Link className="underline" href="/guides/airport-jobs">空港で働く仕事の種類 ↗</Link></li>
+          <li><Link className="underline" href="/guides/traditional-crafts">伝統工芸の職人になるには ↗</Link></li>
+          <li><Link className="underline" href="/guides/space-jobs">宇宙に関わる仕事 ↗</Link></li>
+        </ul>
+        <p className="mt-4"><Link href="/guides" className="underline">職業比較ガイド一覧へ →</Link></p>
+      </section>
       <section className="explorer-entry-station" aria-labelledby="explorer-entry-title">
         <header className="explorer-section-head">
           <span>02 / 知っている仕事から</span>
