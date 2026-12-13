@@ -173,9 +173,9 @@ export default async function JobPage({
 
         <dl className="mt-4 flex flex-wrap gap-x-6 gap-y-1 text-sm text-[var(--muted)]">
           <div className="flex gap-2">
-            <dt>珍しさ</dt>
+            <dt>珍しさ（図鑑の編集分類）</dt>
             <dd className="text-[var(--foreground)]">
-              {RARITY_LABEL[job.rarity]}
+              {RARITY_LABEL[job.rarity]}<span className="block text-xs text-[var(--muted)]">人数統計ではありません</span>
             </dd>
           </div>
           <div className="flex gap-2">

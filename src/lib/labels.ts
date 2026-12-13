@@ -6,11 +6,11 @@ import type { Familiarity, Lifecycle, Rarity } from "@/types";
  */
 
 export const RARITY_LABEL: Record<Rarity, string> = {
-  1: "どの街にもいる",
-  2: "意識しないと会わない",
-  3: "業界に近づかないと会わない",
-  4: "全国で数百人規模",
-  5: "全国で数十人規模",
+  1: "身近な仕事",
+  2: "意識すると出会える仕事",
+  3: "専門分野で出会う仕事",
+  4: "日常では出会いにくい仕事",
+  5: "特に出会う機会が少ない仕事",
 };
 
 export const FAMILIARITY_LABEL: Record<Familiarity, string> = {
