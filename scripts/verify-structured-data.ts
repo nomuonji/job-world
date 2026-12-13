@@ -127,6 +127,11 @@ for (const url of sitemapUrls) {
   const file = urlToFile(url);
   if (!file) fail(`sitemapにあるURLのHTMLが生成されていません: ${url}`);
   const html = readFileSync(file, "utf8");
+  if (/\/jobs\/[^/]+$/.test(new URL(url).pathname) || new URL(url).pathname === "/rare-jobs") {
+    const visible = decodeEntities(html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<[^>]+>/g, " "));
+    if (/全国で数(?:十|百|千)人規模/.test(visible)) fail("根拠のない珍度の人数表示: " + url);
+    if (new URL(url).pathname.startsWith("/jobs/") && !visible.includes("人数統計ではありません")) fail("珍度の説明が欠けています: " + url);
+  }
   const blocks = jsonLdBlocks(html);
   const types = new Set<string>();
   const errors: string[] = [];
