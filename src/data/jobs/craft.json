@@ -276,23 +276,20 @@
       ],
       "kanaJa": "がらすしょくにん",
       "emoji": "🍶",
-      "summaryJa": "溶けたガラスを一息の間に、決めた形に仕上げる。",
-      "descriptionJa": "高温で溶かしたガラスを吹き竿に付けて、息を吹き込み形を作る職。ガラスは1000度を超える温度で柔らかくなるが、冷えると数秒で固まるため、作業は一瞬の判断の連続になる。一度付けた形は戻せず、回転を続けながら竿の先で形を整える。仕上がりの良し悪しは、その一連の手の動きだけで決まる。",
-      "surpriseJa": "吹きガラスは「やり直しがきかない」仕事の代表。ガラスは冷えると固まるため、作業中に迷う時間がない。形を決める判断の多くが数秒のうちに行われる。",
-      "howToBecomeJa": "ガラス工房に弟子入りし、技術を学ぶ。専門学校や工房の講座から始める場合も多い。",
+      "summaryJa": "熱で形を変え、徐冷で形を残す。吹きガラスの職人。",
+      "descriptionJa": "吹きガラスの職人は、溶けたガラスを中空の吹き竿に巻き取り、竿を回しながら息を吹き込み、道具で器の形を整える。作業中に温度が下がって硬くなると、再加熱して成形を続ける。グラスでは底を平らにし、底側に別の竿（ポンテ）を付けて吹き竿から切り離し、口を広げる。成形後は徐冷炉で時間をかけて冷却し、急冷によるひずみや割れを防ぐ。工房によっては器や作品の制作だけでなく、仕上げ、体験講座の指導も担う。光学レンズの製造や眼鏡の調整とは別の仕事だ。",
+      "surpriseJa": "成形の手を止めた時点ではまだ完成ではない。大阪のクラフトパークでは、グラスを徐冷炉に入れ一晩かけて冷ます。短い加熱・成形を繰り返す時間と、ゆっくり冷却する時間の両方を管理する仕事だ。",
+      "howToBecomeJa": "まず設備のある工房の体験・基礎講座で、吹き竿の扱いと熱の加減を学べる。職業を目指すなら、富山ガラス造形研究所のような専門教育機関で技術・造形を学ぶ経路や、工房で補助・制作を経験する経路がある。大阪クラフトパークの基礎講座は3時間×10回で、グラス等の成形を学ぶ例。富山ガラス工房は人材育成、製品制作・普及を行う施設であり、講座修了や体験参加が採用・独立を保証するわけではない。募集条件は個別の工房で確認する。",
       "tags": [
         "setting.workshop",
         "subject.glass",
         "subject.fire",
-        "subject.clay",
-        "action.assemble",
-        "action.shave",
+        "action.design",
         "action.measure",
         "sense.temperature",
         "sense.fingertip",
         "sense.color",
-        "condition.apprenticeship",
-        "condition.few-practitioners",
+        "condition.danger",
         "temperament.repeatable",
         "temperament.aesthetic",
         "industry.craft"
@@ -300,20 +297,26 @@
       "rarity": 4,
       "familiarity": 3,
       "lifecycle": "traditional",
-      "edges": [
-        {
-          "to": "optician",
-          "kind": "supplies",
-          "noteJa": "眼鏡レンズの素材になる光学ガラスは、ガラスを扱う職人が作る。"
-        }
-      ],
+      "edges": [],
       "sources": [
         {
-          "titleJa": "日本ガラス工芸協会",
-          "url": "https://www.jgaa.or.jp/"
+          "titleJa": "吹きガラス工房：工程・基礎講座",
+          "url": "https://osaka-craftpark.com/create/glass"
+        },
+        {
+          "titleJa": "琉球ガラス王国UFUYA：制作体験の工程",
+          "url": "https://www.ryukyugarasu-ufuya.co.jp/experience/"
+        },
+        {
+          "titleJa": "富山ガラス造形研究所：学校案内",
+          "url": "https://toyamaglass.ac.jp/school/"
+        },
+        {
+          "titleJa": "富山ガラス工房：施設の概要・人材育成",
+          "url": "https://www.toyama-garasukobo.jp/institution/"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-11"
     },
     {
       "slug": "kumihimo-braider",
