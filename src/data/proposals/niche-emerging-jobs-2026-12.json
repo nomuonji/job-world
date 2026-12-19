@@ -1,7 +1,8 @@
 {
   "version": "2026-12-20",
   "issue": 58,
-  "description": "マイナー×センス系・AI耐性・2026年新興職種の構造化提案データ（既存 src/data/jobs/*.json への移植用）",
+  "totalJobs": 40,
+  "description": "マイナー×センス系・AI耐性・2026年新興職種・拡張領域（一次産業/地域再生/宇宙/バイオ/伝統発酵/海洋/教育）の構造化提案データ（既存 src/data/jobs/*.json への移植用）",
   "jobs": [
     {
       "slug": "aging-prop-finisher",
@@ -376,6 +377,231 @@
         "weekendExperiment": "定例会議1つを非同期ドキュメント運用に置き換えるテンプレートと運用ルールを設計する。",
         "firstMonetization": "リモートチーム・副業メンバー混在組織の運用設計・改善支援。",
         "portfolioIdea": "議事録・意思決定ログ・ハンドオフ設計の実例テンプレ集。"
+      }
+    },
+    {
+      "slug": "heirloom-koji-strain-keeper",
+      "title": "種麹屋・在来麹菌の管理師",
+      "categoryFile": "food-fermentation.json",
+      "group": "expanded_domains_2026",
+      "summary": "酒・味噌・醤油の個性を根底で決める麹菌や在来酵母を、温度・湿度・香りの微細な観察で継いでいく仕事。",
+      "entryTypes": ["apprenticeship", "cross_domain"],
+      "aiResistanceReasons": ["physical_judgment", "one_off_restoration"],
+      "industryPhase": "traditional_niche",
+      "firstStep": {
+        "weekendExperiment": "家庭での米麹づくりで温度・湿度推移と香り変化のログを取る。",
+        "firstMonetization": "発酵ワークショップ補助や小規模蔵元の商品企画・記録支援。",
+        "portfolioIdea": "バッチごとの環境条件と風味プロファイルの観察ノート。"
+      }
+    },
+    {
+      "slug": "urban-beekeeper-pollinator-designer",
+      "title": "都市養蜂・ポリネーター環境設計者",
+      "categoryFile": "nature.json",
+      "group": "expanded_domains_2026",
+      "summary": "都市の屋上や空き地にミツバチや送粉昆虫の生息環境をつくり、季節の花と地域の生態系を設計する仕事。",
+      "entryTypes": ["side_job_friendly", "apprenticeship"],
+      "aiResistanceReasons": ["physical_judgment", "field_infra"],
+      "industryPhase": "rediscovered_shortage",
+      "firstStep": {
+        "weekendExperiment": "近隣の都市養蜂プロジェクトの見学や、季節ごとの蜜源植物マップを作る。",
+        "firstMonetization": "施設・企業屋上の環境教育イベント運営や蜂蜜の地域コラボ企画。",
+        "portfolioIdea": "開花カレンダーと蜂群の季節変化を記録したレポート。"
+      }
+    },
+    {
+      "slug": "sustainable-trail-builder",
+      "title": "里山・トレイルビルダー（登山道・林道の補修設計）",
+      "categoryFile": "nature.json",
+      "group": "expanded_domains_2026",
+      "summary": "雨水や人の踏み圧を読み解き、地形を壊さず自然に馴染む道筋と排水を設計・施工する仕事。",
+      "entryTypes": ["apprenticeship", "side_job_friendly"],
+      "aiResistanceReasons": ["physical_judgment", "field_infra"],
+      "industryPhase": "rediscovered_shortage",
+      "firstStep": {
+        "weekendExperiment": "各地の登山道整備ボランティアに参加し、水切りや石組みの構造を観察する。",
+        "firstMonetization": "自治体・観光協会・キャンプ場向けのトレイル整備・案内サポート。",
+        "portfolioIdea": "侵食箇所の診断と補修ビフォーアフター記録。"
+      }
+    },
+    {
+      "slug": "vacant-space-area-renovator",
+      "title": "空き家・廃校の「使い道」編集者（エリアリノベーター）",
+      "categoryFile": "infrastructure.json",
+      "group": "expanded_domains_2026",
+      "summary": "使われなくなった建物や地域資産を、街の文脈と借り手の物語から組み直して新しい拠点に変える仕事。",
+      "entryTypes": ["cross_domain", "side_job_friendly"],
+      "aiResistanceReasons": ["human_trust", "field_infra", "one_off_restoration"],
+      "industryPhase": "rediscovered_shortage",
+      "firstStep": {
+        "weekendExperiment": "地元の空き物件1つを題材に、周辺動線・履歴・仮の事業計画を1枚にまとめる。",
+        "firstMonetization": "小規模オーナー向けの空間企画・ポップアップ運営代行。",
+        "portfolioIdea": "物件ポテンシャル調査シートと実証イベントの記録。"
+      }
+    },
+    {
+      "slug": "blue-carbon-restoration-diver",
+      "title": "ブルーカーボン（藻場・干潟）再生ダイバー",
+      "categoryFile": "nature.json",
+      "group": "expanded_domains_2026",
+      "summary": "海草藻場や干潟の保全・植生調査・再生施工を現場の海中で担い、海洋炭素吸収源を守る専門職。",
+      "entryTypes": ["apprenticeship", "emerging_role"],
+      "aiResistanceReasons": ["physical_judgment", "field_infra"],
+      "industryPhase": "emerging_2025_plus",
+      "firstStep": {
+        "weekendExperiment": "ダイビングライセンス要件や国内ブルーカーボン実証事業の事例を調べる。",
+        "firstMonetization": "海洋環境調査の陸上補助・データ整理・ボランティアコーディネート。",
+        "portfolioIdea": "海域ごとの藻場変化と炭素クレジット制度の整理メモ。"
+      }
+    },
+    {
+      "slug": "satellite-ground-truth-analyst",
+      "title": "衛星データ×現場照合（リモートセンシング）アナリスト",
+      "categoryFile": "aerospace.json",
+      "group": "expanded_domains_2026",
+      "summary": "宇宙からの衛星画像と現地の農地・森林・インフラ状況を突き合わせ、変化の兆候を読み解く仕事。",
+      "entryTypes": ["emerging_role", "side_job_friendly", "cross_domain"],
+      "aiResistanceReasons": ["physical_judgment", "accountability_boundary"],
+      "industryPhase": "emerging_2025_plus",
+      "firstStep": {
+        "weekendExperiment": "公開衛星データ（Sentinel等）と現地写真を比較して植生や水害跡を解析する。",
+        "firstMonetization": "農業・防災・不動産調査向けの衛星画像レポート作成受託。",
+        "portfolioIdea": "時系列変化の可視化ノートと現地確認結果の突き合わせ事例。"
+      }
+    },
+    {
+      "slug": "small-satellite-mission-operator",
+      "title": "小型衛星・軌道上ミッション運用オペレーター",
+      "categoryFile": "aerospace.json",
+      "group": "expanded_domains_2026",
+      "summary": "通信・観測・デブリ除去などの小型衛星を、限られた通信窓と電力制約の中で安全に運用する仕事。",
+      "entryTypes": ["emerging_role", "cross_domain"],
+      "aiResistanceReasons": ["accountability_boundary", "field_infra"],
+      "industryPhase": "emerging_2025_plus",
+      "firstStep": {
+        "weekendExperiment": "地上局受信（アマチュア衛星等）や軌道力学シミュレーションの基礎を試す。",
+        "firstMonetization": "宇宙スタートアップの運用ツール整備・テスト手順作成補助。",
+        "portfolioIdea": "模擬衛星運用シナリオと異常時チェックリスト。"
+      }
+    },
+    {
+      "slug": "bio-material-process-maker",
+      "title": "菌糸・藻類などバイオ素材のプロセス技術者",
+      "categoryFile": "science.json",
+      "group": "expanded_domains_2026",
+      "summary": "菌糸体や海藻由来の代替レザー・包装材を、培養条件と手触りのバランスを詰めて実用化する仕事。",
+      "entryTypes": ["emerging_role", "cross_domain"],
+      "aiResistanceReasons": ["physical_judgment", "one_off_restoration"],
+      "industryPhase": "emerging_2025_plus",
+      "firstStep": {
+        "weekendExperiment": "バイオプラスチックや紙・繊維の簡易試作を行い、強度・柔軟性・質感を記録する。",
+        "firstMonetization": "素材スタートアップの試作評価補助やブランド向けサンプルブック作成。",
+        "portfolioIdea": "配合・乾燥条件別の物性と風合いサンプル帳。"
+      }
+    },
+    {
+      "slug": "underutilized-fish-value-designer",
+      "title": "在来漁法・未利用魚のバリューチェーン設計者",
+      "categoryFile": "primary.json",
+      "group": "expanded_domains_2026",
+      "summary": "市場に出回りにくい未利用魚や地域漁法を、締め方・熟成・料理文脈・直販設計で高付加価値に変える仕事。",
+      "entryTypes": ["side_job_friendly", "cross_domain"],
+      "aiResistanceReasons": ["physical_judgment", "human_trust"],
+      "industryPhase": "rediscovered_shortage",
+      "firstStep": {
+        "weekendExperiment": "産地の水揚げリストを調べ、季節ごとの未利用魚と適した調理法をまとめる。",
+        "firstMonetization": "漁師・飲食店間のマッチングや小規模ポップアップ・情報発信。",
+        "portfolioIdea": "魚種別の処理・熟成比較ログとレシピ設計。"
+      }
+    },
+    {
+      "slug": "biochar-soil-carbon-director",
+      "title": "バイオ炭・土壌炭素固定の現場ディレクター",
+      "categoryFile": "primary.json",
+      "group": "expanded_domains_2026",
+      "summary": "間伐材や農残渣を炭化して農地へ戻し、土壌改善と炭素固定の実測・認証プロセスを現場でつなぐ仕事。",
+      "entryTypes": ["emerging_role", "cross_domain"],
+      "aiResistanceReasons": ["physical_judgment", "field_infra", "accountability_boundary"],
+      "industryPhase": "emerging_2025_plus",
+      "firstStep": {
+        "weekendExperiment": "地域の林業・農業残渣の分布とバイオ炭関連のJ-クレジット制度を調べる。",
+        "firstMonetization": "農林事業者の導入調査・申請ドキュメント整備の支援。",
+        "portfolioIdea": "残渣量・炭化コスト・土壌効果の簡易試算シート。"
+      }
+    },
+    {
+      "slug": "local-oral-history-archivist",
+      "title": "地域アーカイブ・口述史（オーラルヒストリー）編纂者",
+      "categoryFile": "heritage.json",
+      "group": "expanded_domains_2026",
+      "summary": "消えゆく方言・祭り・町工場の技・暮らしの記憶を聞き取り、後世が使える一次資料として整理する仕事。",
+      "entryTypes": ["side_job_friendly", "cross_domain"],
+      "aiResistanceReasons": ["human_trust", "one_off_restoration"],
+      "industryPhase": "rediscovered_shortage",
+      "firstStep": {
+        "weekendExperiment": "地域の老舗店主や職人1人に聞き取りし、音声と年表付きのデジタル小冊子にする。",
+        "firstMonetization": "自治体・郷土資料館・商店会の記念誌やデジタルアーカイブ制作。",
+        "portfolioIdea": "権利整理・文字起こし・索引設計まで含めたサンプル公開。"
+      }
+    },
+    {
+      "slug": "microgrid-resilience-coordinator",
+      "title": "地域レジリエンス／マイクログリッド運用調整員",
+      "categoryFile": "energy.json",
+      "group": "expanded_domains_2026",
+      "summary": "災害時にも電気と生活を途切れさせないよう、地域電源・蓄電池・避難拠点・住民合意をつなぐ仕事。",
+      "entryTypes": ["emerging_role", "cross_domain"],
+      "aiResistanceReasons": ["human_trust", "field_infra", "accountability_boundary"],
+      "industryPhase": "emerging_2025_plus",
+      "firstStep": {
+        "weekendExperiment": "居住地域の避難所電源・ハザードマップ・太陽光設備の配置を地図化する。",
+        "firstMonetization": "自治体・団地・企業拠点のBCP（事業継続計画）や防災ワークショップ設計。",
+        "portfolioIdea": "停電時72時間の電力配分シミュレーション案。"
+      }
+    },
+    {
+      "slug": "field-sound-recordist",
+      "title": "自然音・環境音のフィールドレコーディスト",
+      "categoryFile": "entertainment.json",
+      "group": "expanded_domains_2026",
+      "summary": "雨音・虫の声・港の軋み・街の空気など、その時間と場所でしか録れない「生きた音」を採取・編集する仕事。",
+      "entryTypes": ["side_job_friendly", "portfolio_first"],
+      "aiResistanceReasons": ["physical_judgment", "one_off_restoration"],
+      "industryPhase": "traditional_niche",
+      "firstStep": {
+        "weekendExperiment": "携帯レコーダーで異なる時間帯・場所の環境音を3本録り、ノイズ処理と解説をつける。",
+        "firstMonetization": "映画・ゲーム・ポッドキャスト・展示空間向けの独自音素材ライブラリ販売。",
+        "portfolioIdea": "季節・天候・地形別のフィールド録音マップ。"
+      }
+    },
+    {
+      "slug": "adaptive-prosthetics-fitter",
+      "title": "スポーツ義肢・装具のパーソナルフィッティング職人",
+      "categoryFile": "medical.json",
+      "group": "expanded_domains_2026",
+      "summary": "使う人の筋力・重心・競技動作のクセに合わせて、義肢や装具のミリ単位の違和感を詰めていく仕事。",
+      "entryTypes": ["apprenticeship", "cross_domain"],
+      "aiResistanceReasons": ["physical_judgment", "human_trust", "one_off_restoration"],
+      "industryPhase": "traditional_niche",
+      "firstStep": {
+        "weekendExperiment": "義肢装具士の養成経路やパラアスリート支援現場の公開事例を調べる。",
+        "firstMonetization": "装具・インソール工房での製作補助やフィッティング記録サポート。",
+        "portfolioIdea": "動作観察と違和感の言語化・調整仮説ノート。"
+      }
+    },
+    {
+      "slug": "inquiry-learning-designer",
+      "title": "探究学習・オルタナティブ教育のプログラム設計者",
+      "categoryFile": "education.json",
+      "group": "expanded_domains_2026",
+      "summary": "正解のある暗記ではなく、地域や現場の問いに向き合って手を動かす学びの場と伴走体験を設計する仕事。",
+      "entryTypes": ["side_job_friendly", "cross_domain"],
+      "aiResistanceReasons": ["human_trust", "accountability_boundary"],
+      "industryPhase": "rediscovered_shortage",
+      "firstStep": {
+        "weekendExperiment": "中高生〜大人向けに90分の「身近な違和感から問いを作る」ワークショップ案を組む。",
+        "firstMonetization": "学校・図書館・地域拠点・企業研修での外部講師やプログラム監修。",
+        "portfolioIdea": "実施後の振り返りメモと参加者アウトプット事例集。"
       }
     }
   ]
