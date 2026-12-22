@@ -127,7 +127,6 @@
     "wedding-planner"
   ],
   "action.diagnose": [
-    "ai-annotator",
     "antique-dealer",
     "archivist",
     "beekeeper",
@@ -655,7 +654,6 @@
     "winemaker"
   ],
   "condition.freelance": [
-    "ai-annotator",
     "animator",
     "astronomer",
     "bankruptcy-trustee",
@@ -816,7 +814,6 @@
   ],
   "condition.solo": [
     "actuary",
-    "ai-annotator",
     "antique-dealer",
     "barrel-maker",
     "bookbinder",
@@ -1172,7 +1169,6 @@
     "wind-turbine-technician"
   ],
   "sense.color": [
-    "ai-annotator",
     "animator",
     "antique-dealer",
     "aquarium-curator",
@@ -1457,7 +1453,6 @@
   ],
   "sense.stillness": [
     "actuary",
-    "ai-annotator",
     "air-traffic-controller",
     "airline-pilot",
     "animator",
@@ -2120,7 +2115,6 @@
     "sumo-referee"
   ],
   "subject.light": [
-    "ai-annotator",
     "animator",
     "astronomer",
     "circus-performer",
@@ -2489,6 +2483,7 @@
   ],
   "temperament.detail": [
     "actuary",
+    "ai-annotator",
     "aircraft-maintenance-engineer",
     "antique-dealer",
     "archivist",

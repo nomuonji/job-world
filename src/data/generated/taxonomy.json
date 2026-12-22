@@ -277,7 +277,7 @@
         "査定"
       ],
       "criteriaJa": "状態を観察して正体や価値を判定する場合。",
-      "df": 34
+      "df": 33
     },
     {
       "id": "action.nurture",
@@ -600,7 +600,7 @@
         "ひとり"
       ],
       "criteriaJa": "一件の仕事を最初から最後まで一人で担う形式が基本の場合。",
-      "df": 54
+      "df": 53
     },
     {
       "id": "condition.team",
@@ -692,7 +692,7 @@
       ],
       "criteriaJa": "企業に雇用されず、案件ごとに契約して働く形式が主である場合。",
       "parentId": "condition.solo",
-      "df": 15
+      "df": 14
     },
     {
       "id": "condition.on-call",
@@ -1053,7 +1053,7 @@
         "色味"
       ],
       "criteriaJa": "微妙な色差の判別が仕事の質を決める場合。",
-      "df": 54
+      "df": 53
     },
     {
       "id": "sense.tilt",
@@ -1105,7 +1105,7 @@
         "動かない"
       ],
       "criteriaJa": "同じ姿勢を保ち続けることが作業条件である場合。",
-      "df": 46
+      "df": 45
     },
     {
       "id": "sense.night-vision",
@@ -1723,7 +1723,7 @@
         "採光"
       ],
       "criteriaJa": "光の当て方・見え方をつくることが仕事である場合。",
-      "df": 15
+      "df": 14
     },
     {
       "id": "subject.smell-matter",
@@ -1949,7 +1949,7 @@
         "こだわる"
       ],
       "criteriaJa": "わずかな差を放置できないことが仕事の質に直結する場合。",
-      "df": 61
+      "df": 62
     },
     {
       "id": "temperament.repeatable",
