@@ -309,24 +309,21 @@
       ],
       "kanaJa": "かせきふくげんぎじゅつしゃ",
       "emoji": "🦴",
-      "summaryJa": "岩に埋まった骨を、削って慎重に浮かび上がらせる。",
-      "descriptionJa": "発掘された化石の周囲の岩を取り除き、研究や展示に使える形にする職。化石は硬い岩の中に埋まっているため、ノミや細い道具で時間をかけて削り出す。骨を傷つけないために、岩の硬さと化石の硬さの違いを触感で見分ける。繊細な作業が多く、一つの標本に数年かかることもある。削り出した骨の表面をそのまま保存するために、補強材で固める作業も行う。研究に使える状態で標本を残すことが、後の研究者への引き継ぎになる。",
-      "surpriseJa": "化石を掘り出す作業は考古学ではなく、岩の中の骨を傷つけないようにする繊細な彫刻作業に近い。削りすぎれば数億年前の標本が台無しになる。",
-      "howToBecomeJa": "大学の研究室や博物館で技術を学ぶ。古生物学の知識と実技訓練の両方が要る。",
+      "summaryJa": "化石の周囲の岩を取り除き、研究に使える状態に整える。",
+      "descriptionJa": "化石復元技術者は、採集された化石を研究や展示に使える状態へ整える。化石が周囲の岩（母岩）に包まれている場合、標本を支える石こうの覆いを外し、状態に合わせて母岩を取り除く。手工具や圧縮空気で動く道具を使い、小さな標本では顕微鏡をのぞきながら作業することもある。\n\n【標本を守る】化石と母岩の性質に応じ、機械的に除く方法や薬品を用いる方法を選ぶ。振動や薬品は標本を傷めるおそれがある。ひびや弱い部分の補強、破損箇所の修復、保管方法の検討も仕事に含まれる。\n\n【研究との関わり】ロンドン自然史博物館では、海生爬虫類の頭骨の古い補修材を取り除き、破損を直して新しい保護用の覆いを作った例がある。研究者が頭骨の見えなかった部分を調べられるよう、周囲の岩も除いた。展示の見た目を整える際も、科学的な正確さを優先する。",
+      "surpriseJa": "展示する骨格のすべてを実物で組み立てることが研究に有利とは限らない。ロンドン自然史博物館のマンテリサウルスでは、実物の頭骨は研究上の価値を考えて組み直さずに保管し、展示には二つの部分標本を基にした複製を使った。",
+      "howToBecomeJa": "【国内の採用例を調べる】兵庫県立人と自然の博物館の研究報告（2014年）では、当時、化石の剖出（クリーニング）作業員をハローワークなどで募集し、面接と実技で選考した例が紹介されている。実技には、石こうに埋めたボトルのキャップを傷つけないように露出させる課題があった。これは当時の一施設の例で、現在の募集条件を示すものではない。\n\n【技能を学ぶ】米国自然史博物館は、地質学や保存、材料の知識に加え、実物を扱う経験の重要性を説明し、地域の自然史博物館に作業室やボランティアの受け入れがあるか尋ねる方法を挙げている。募集がある場合は、研修内容、活動時間、応募条件を施設ごとに確認する。",
       "tags": [
         "setting.museum",
         "setting.laboratory",
         "setting.workshop",
         "subject.stone",
-        "subject.animal",
-        "subject.antique",
         "action.restore",
         "action.shave",
         "action.measure",
         "sense.fingertip",
         "sense.fine-motor",
         "sense.tilt",
-        "condition.few-practitioners",
         "condition.solo",
         "temperament.detail",
         "temperament.repeatable",
@@ -338,11 +335,19 @@
       "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "国立科学博物館",
-          "url": "https://www.kahaku.go.jp/"
+          "titleJa": "ロンドン自然史博物館｜Fossil preparation",
+          "url": "https://www.nhm.ac.uk/discover/fossil-preparation.html"
+        },
+        {
+          "titleJa": "池田ほか｜脊椎動物化石の剖出技師の選考・育成方法の開発（2014年）",
+          "url": "https://www.palaeo-soc-japan.jp/publications/96%20Ikeda%20et%20al.pdf"
+        },
+        {
+          "titleJa": "米国自然史博物館｜Training to Become a Fossil Preparator",
+          "url": "https://www.amnh.org/research/paleontology/vertebrate/fossil-preparation/resources/training"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "museum-curator",
