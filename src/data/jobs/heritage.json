@@ -213,10 +213,10 @@
       ],
       "kanaJa": "ぶんかざいしゅうふくか",
       "emoji": "🏺",
-      "summaryJa": "直しすぎないこと、そして必ず元に戻せることが原則。",
-      "descriptionJa": "絵画・彫刻・出土品などの文化財を、これ以上傷まないよう手当てする専門職。現代の修復では、失われた部分を勝手に作り直さないこと、そして後の時代に別の判断が下されたときのために、加えた処置を取り除けるようにしておくことが原則とされる。作業前後の状態を写真と記述で詳細に残すところまでが仕事に含まれる。",
-      "surpriseJa": "現代の文化財修復では、加えた手当てを後から取り除けることが条件になっている。直した跡を消してしまうと、後の時代の人が判断をやり直せなくなるため。",
-      "howToBecomeJa": "美術系大学の保存修復課程や、修復工房での実務経験を経る経路がある。",
+      "summaryJa": "文化財の材質と傷みを調べ、保存に必要な処置を考える。",
+      "descriptionJa": "文化財修復家は、絵画や彫刻、出土品などの材質、作り方、劣化状態を調べ、保存修復に取り組む。対象の歴史や使われ方も調べ、博物館の学芸員などと相談して、どこにどんな処置を行うか方針を決める。\n\n【処置を選ぶ】傷みが進む原因や素材の性質に応じて、補強や欠損部分の補修などに使う材料と方法を検討する。国際博物館会議の保存部門は、周囲の環境を整える予防的な保存、進行中の劣化を抑える処置、鑑賞や理解を助ける修復を目的別に区分している。\n\n【記録を残す】作業前後の写真や図面、処置の日時・担当者・材料・判断の理由などを記録する。将来の担当者が、加えた処置を確かめて次の保存修復を検討する手掛かりになる。",
+      "surpriseJa": "日本画の絹に欠損がある場合、補う絹を元の絹に近い劣化状態に調整する例がある。文部科学省の資料では、補修用の絹を人工的に劣化させて使う方法を紹介している。見た目を新しくすることだけが修復の目的ではない。",
+      "howToBecomeJa": "【対象ごとに学ぶ】東京藝術大学の文化財保存学専攻には、日本画、油画、彫刻、工芸、建造物などの保存修復研究分野がある。材料や技法を調べ、対象に応じた修復実習や模写・模刻などを通じて学ぶ。\n\n【仕事の入口を確かめる】修復工房や博物館などでは、扱う資料や担当する調査・処置が異なる。志望先の募集で、必要な専門分野、実習・実務経験、資格や認定の指定を確認する。",
       "tags": [
         "setting.workshop",
         "setting.museum",
@@ -229,8 +229,6 @@
         "sense.fingertip",
         "sense.color",
         "sense.fine-motor",
-        "condition.certification",
-        "condition.solo",
         "temperament.detail",
         "temperament.aesthetic",
         "temperament.curious",
@@ -243,16 +241,24 @@
         {
           "to": "sword-polisher",
           "kind": "confusable",
-          "noteJa": "どちらも古いものを扱うが、研師は削って現し、修復家は足して留める。手の向きが逆になっている。"
+          "noteJa": "刀剣研師は刀身を研磨する。文化財修復家は対象の材質や劣化を調べ、学芸員らと処置方針を検討する。"
         }
       ],
       "sources": [
         {
-          "titleJa": "文化庁 文化財の保存・活用",
-          "url": "https://www.bunka.go.jp/seisaku/bunkazai/"
+          "titleJa": "文部科学省｜文化財保存技術と文化財の修復",
+          "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu3/toushin/attach/1332156.htm"
+        },
+        {
+          "titleJa": "ICOM-CC｜Terminology for conservation",
+          "url": "https://www.icom-cc.org/en/terminology-for-conservation"
+        },
+        {
+          "titleJa": "東京藝術大学｜文化財保存学の研究分野",
+          "url": "https://www.geidai.ac.jp/department/gs_fine_art/independent_course"
         }
       ],
-      "updatedAt": "2026-08-06"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "document-conservator",

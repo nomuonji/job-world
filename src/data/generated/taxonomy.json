@@ -522,7 +522,7 @@
         "検定"
       ],
       "criteriaJa": "業界団体などの認定が実質的な参入条件になっている場合。",
-      "df": 25
+      "df": 24
     },
     {
       "id": "condition.apprenticeship",
@@ -600,7 +600,7 @@
         "ひとり"
       ],
       "criteriaJa": "一件の仕事を最初から最後まで一人で担う形式が基本の場合。",
-      "df": 53
+      "df": 52
     },
     {
       "id": "condition.team",
