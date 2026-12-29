@@ -228,24 +228,20 @@
       ],
       "kanaJa": "しんじゅようしょくのかくいれしょくにん",
       "emoji": "🦪",
-      "summaryJa": "生きた貝を開き、数十秒で核と外套膜を差し込む。",
-      "descriptionJa": "アコヤ貝の体内に真珠の核と外套膜の小片を挿入する専門技術者。貝をわずかに開いて器具で生殖巣に切開を入れ、核を正確な位置に置く。処置が長引くほど貝が弱るため、一個あたり数十秒で終える速さが要る。挿入位置がずれると真珠が歪んだり、貝が核を吐き出したりするため、養殖の成否がこの数十秒に集約される。",
-      "surpriseJa": "真珠は貝が偶然作るものではなく、人が核を埋め込んで作らせている。一年以上かけて育つ真珠の質は、最初の数十秒の手つきでほぼ決まってしまう。",
-      "howToBecomeJa": "養殖業者のもとで技術を習得する。熟練までに数年を要するとされる。",
+      "summaryJa": "アコヤガイに核と外套膜片を入れ、真珠が育つきっかけを作る。",
+      "descriptionJa": "真珠養殖の核入れ職人は、養殖用の母貝に核と外套膜の小片を入れる挿核を担う。核は真珠の中心になる玉で、外套膜片の細胞が核を包む真珠袋を作り、その内側に真珠層が重なっていく。\n\n【核入れの後】核入れを終えた貝は海で育てる。愛媛県の養殖例では、その後およそ10か月から2年育成して浜揚げする。養殖場によっては、挿核と、水温や天候を見て貝を管理する海事作業を分担する。",
+      "surpriseJa": "核を入れる方法がすべての養殖真珠に当てはまるわけではない。愛媛県漁業協同組合の解説では、淡水真珠には核を入れず、外套膜片を使う例もある。",
+      "howToBecomeJa": "【養殖場で学ぶ】真珠養殖の事業者に就職する際は、挿核の指導を受けられるか、貝の手入れや浜揚げも担当するかを確認する。三重県の漁業就業者向け紹介では、養殖場で核入れ、貝掃除、浜揚げを経験しながら飼育を学ぶ例が示されている。\n\n【習得期間の見方】同紹介で事業者は核入れを繊細な作業とし、習得に約3年を見込んでいる。現場の一例なので、応募先で練習の進め方や担当範囲を尋ねたい。",
       "tags": [
         "setting.sea",
         "setting.workshop",
         "subject.animal",
         "subject.water",
-        "action.assemble",
-        "action.measure",
-        "action.sort",
+        "action.record",
         "sense.fingertip",
         "sense.fine-motor",
         "sense.stillness",
         "condition.seasonal",
-        "condition.few-practitioners",
-        "condition.solo",
         "temperament.detail",
         "temperament.repeatable",
         "industry.primary"
@@ -255,11 +251,23 @@
       "lifecycle": "traditional",
       "sources": [
         {
-          "titleJa": "水産庁 真珠養殖",
-          "url": "https://www.jfa.maff.go.jp/"
+          "titleJa": "愛媛県｜真珠（アコヤ貝）",
+          "url": "https://www.pref.ehime.jp/h37100/suisan_okoku_ehime/fish_shinju.html"
+        },
+        {
+          "titleJa": "愛媛県漁業協同組合｜真珠の用語解説",
+          "url": "https://www.ehimegyoren.or.jp/shinjyu/about/about03.html"
+        },
+        {
+          "titleJa": "TASAKI｜真珠養殖の仕事内容",
+          "url": "https://careers.tasaki.co.jp/job-category/"
+        },
+        {
+          "titleJa": "三重県漁業担い手対策協議会｜真珠養殖の就業紹介",
+          "url": "https://miegyoren.or.jp/ninaite/ryoseeds/open/open-7.html"
         }
       ],
-      "updatedAt": "2026-08-06"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "rice-farmer",
