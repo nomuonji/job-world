@@ -529,25 +529,18 @@
       ],
       "kanaJa": "ちゃし",
       "emoji": "🍵",
-      "summaryJa": "お茶の味を決める蒸し加減を、葉の色と香りで見極める。",
-      "descriptionJa": "茶葉の生産から製茶加工までを担う職。摘んだ茶葉を蒸して揉み、乾燥させる一連の工程で、蒸し加減や温度が香りと味を決める。仕上がった茶葉の味を確かめる「茶の審査」という作業もあり、煎じたお茶を音を立てて飲み、その香りと渋みを評価する。産地の茶師は品種ごとの特徴を把握している。",
-      "surpriseJa": "茶の審査は音を立てて飲むことで行われ、その吸い込む音と香りで品質を判断する。茶師は味わうためではなく、香りを確かめるためにわざと音を立てて飲む。",
-      "howToBecomeJa": "産地の茶農家や製茶工場に就職し、製造技術と審査の方法を学ぶ。",
+      "summaryJa": "荒茶を選び、火入れと合組で仕上げ茶の味を整える。",
+      "descriptionJa": "茶師は茶に関わる人を広く指すこともある。ここでは茶問屋などで荒茶を選び、仕上げ茶を作る仕事を紹介する。産地や摘んだ時期によって異なる茶葉の特徴を見て、仕入れや仕上げに生かす。\n\n【選別と火入れ】荒茶には葉や茎、細かな部分が混じる。ふるいなどで選別し、火入れでは温度や時間を調整して香りや味を整える。火入れの加減で、青い香りの残り方や香ばしさが変わる。\n\n【合組】複数の茶葉を組み合わせる作業を合組という。葉ごとの味や香りを確かめ、目指す仕上がりに合わせて配合を調整する。一つの産地の特徴を生かす商品もある。",
+      "surpriseJa": "全国茶審査技術競技大会では、茶葉の形や香り、いれた茶の味などを手掛かりに、産地や品種、摘採時期を判別する。茶師の日々の仕入れや合組と関わる技能を競う場だ。",
+      "howToBecomeJa": "【茶問屋などで経験を積む】農林水産省の取材では、電機メーカーで働いた後、家業の茶問屋に入った茶師が、茶葉をよく見て香りを確かめることを重ねた例を紹介している。茶の仕入れ、火入れ、合組、販売のどこを担当するかは職場ごとに確認する。\n\n【審査の技能を調べる】全国茶審査技術競技大会には成績に応じた段位がある。大会の段位と採用条件は同じものではないので、応募先が求める経験や資格は募集要項で確認したい。",
       "tags": [
-        "setting.farm",
         "setting.workshop",
-        "subject.plant",
         "subject.food",
         "subject.fire",
-        "action.cook",
         "action.sort",
-        "action.measure",
         "sense.taste",
         "sense.smell",
         "sense.temperature",
-        "condition.seasonal",
-        "condition.apprenticeship",
-        "condition.few-practitioners",
         "temperament.detail",
         "temperament.repeatable",
         "temperament.curious",
@@ -565,11 +558,19 @@
       ],
       "sources": [
         {
-          "titleJa": "静岡県茶業振興協議会",
-          "url": "https://tea-shizuoka.jp/"
+          "titleJa": "農林水産省｜茶師・前田文男さんへの取材",
+          "url": "https://www.maff.go.jp/j/pr/aff/2204/spe1_01.html"
+        },
+        {
+          "titleJa": "静岡茶商工業協同組合｜日本茶における茶師の役割",
+          "url": "https://www.ocha.or.jp/column/745/"
+        },
+        {
+          "titleJa": "宇治香園｜茶師について",
+          "url": "https://ujikoen.co.jp/guide/knowledge/master/"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "winemaker",

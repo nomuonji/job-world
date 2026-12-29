@@ -104,8 +104,7 @@
     "bread-baker",
     "chocolate-maker",
     "coffee-roaster",
-    "sushi-chef",
-    "tea-master"
+    "sushi-chef"
   ],
   "action.design": [
     "animator",
@@ -256,7 +255,6 @@
     "substation-engineer",
     "swordsmith",
     "tatami-maker",
-    "tea-master",
     "train-driver",
     "tree-doctor",
     "typeface-designer",
@@ -548,7 +546,6 @@
     "sword-polisher",
     "swordsmith",
     "tatami-maker",
-    "tea-master",
     "urushi-lacquerer",
     "washi-papermaker",
     "wig-maker"
@@ -644,7 +641,6 @@
     "sword-polisher",
     "swordsmith",
     "taxonomist",
-    "tea-master",
     "typeface-designer",
     "washi-papermaker",
     "wig-maker",
@@ -806,7 +802,6 @@
     "sake-brewmaster",
     "salt-maker",
     "sericulturist",
-    "tea-master",
     "washi-papermaker",
     "winemaker"
   ],
@@ -1642,7 +1637,6 @@
     "jockey",
     "rice-farmer",
     "sericulturist",
-    "tea-master",
     "veterinarian",
     "wildlife-rehabilitator",
     "winemaker"
@@ -2249,7 +2243,6 @@
     "sericulturist",
     "tatami-maker",
     "taxonomist",
-    "tea-master",
     "tree-doctor",
     "washi-papermaker",
     "winemaker"
