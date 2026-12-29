@@ -269,25 +269,21 @@
       ],
       "kanaJa": "こもんじょしゅうふくし",
       "emoji": "📜",
-      "summaryJa": "虫食いの紙を、新しい紙で裏から補って元に戻す。",
-      "descriptionJa": "古文書や古い書物の劣化を修理する職。紙が破れたり虫に食われたりした箇所を、和紙と糊で裏から補修する。修復は保存を目的とするため、元の状態をできるだけ保つ「最小限の介入」が原則になる。修復前後の状態を写真で記録し、どのような材料を使ったかも残す。修復に使う和紙や糊も保存に適したものを選び、将来の劣化を防ぐ。記録を残すことで、後から調査する人が修復の内容を理解できるようにする。",
-      "surpriseJa": "古文書の修復では、破れた部分を新しい紙で補うが、その紙は古い紙に合わせて漉かれる。色や繊維の向きまで合わせることで、修復した箇所が目立たなくなる。",
-      "howToBecomeJa": "文化財の修復を手がける工房や博物館で技術を学ぶ。保存科学の知識も求められる。",
+      "summaryJa": "古文書の傷みを調べ、紙や綴じを保存できる状態に整える。",
+      "descriptionJa": "古文書修復士は、古い文書や和装本の紙、文字、綴じの状態を調べ、保存や利用のための処置を考える。破れの位置や紙の弱り方によって、補修が必要か、どこまで手を加えるかが変わる。\n\n【紙に合わせた処置】破れを繕う、欠けた部分を補う、裏打ちで支えるなどの方法がある。国立国会図書館は、資料に合わせて和紙の厚さ、柔軟性、色や風合いを選ぶことを説明している。\n\n【綴じと記録】国立公文書館では、資料の損傷を見極め、繕い、裏打ち、紙の繊維で欠損部を補う方法などを使う。再製本では原形を尊重するか、文字を読めるよう綴じ方を変えるかも検討し、処置の内容を記録する。",
+      "surpriseJa": "和紙は裏面だけに使うとは限らない。国立国会図書館によると、薄く透ける和紙を選び、資料の状態を見て文字のある面から補修できる場合もある。",
+      "howToBecomeJa": "【資料保存を学ぶ】図書館や文書館の保存業務、紙資料の材料や劣化について学ぶ。国立国会図書館は国内の図書館向けに資料保存研修を行い、国文学研究資料館と日本古典籍講習会を共催している。対象者と内容は各案内で確認する。\n\n【仕事の範囲を確かめる】国立国会図書館では、専門職員が一点ずつの判断を要する修理・修復を担当し、均一な仕様の合冊製本などは館外業者に委託する例がある。志望先で、資料調査、修復実技、記録のうち何を担当するか確認したい。",
       "tags": [
         "setting.workshop",
         "setting.museum",
         "subject.paper",
         "subject.antique",
         "subject.text",
-        "subject.lacquer",
         "action.restore",
         "action.record",
-        "action.assemble",
         "sense.fingertip",
         "sense.fine-motor",
         "sense.color",
-        "condition.few-practitioners",
-        "condition.solo",
         "temperament.detail",
         "temperament.repeatable",
         "temperament.quiet-pride",
@@ -298,11 +294,23 @@
       "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "国文学研究資料館",
-          "url": "https://www.nijl.ac.jp/"
+          "titleJa": "国立国会図書館｜和紙を使った紙資料の修復",
+          "url": "https://www.ndl.go.jp/file/preservation/iflapac/pac_faq_wasi_shuhuku.pdf"
+        },
+        {
+          "titleJa": "国立国会図書館｜紙資料への対策",
+          "url": "https://www.ndl.go.jp/preservation/collectioncare/care_paper"
+        },
+        {
+          "titleJa": "国立公文書館｜歴史公文書等の再製本",
+          "url": "https://www.archives.go.jp/about/report/pdf/saiseihon_01.pdf"
+        },
+        {
+          "titleJa": "国立国会図書館｜研修・保存フォーラム",
+          "url": "https://www.ndl.go.jp/preservation/cooperation/training_forum"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "fossil-preparator",

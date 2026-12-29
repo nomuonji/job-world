@@ -8,7 +8,6 @@
     "ceramicist",
     "circus-performer",
     "clockmaker",
-    "document-conservator",
     "electrician",
     "flower-artist",
     "game-programmer",
@@ -612,7 +611,6 @@
     "ceramicist",
     "cheese-maker",
     "clockmaker",
-    "document-conservator",
     "falconer",
     "foley-artist",
     "forensic-scientist",
@@ -815,7 +813,6 @@
     "clockmaker",
     "coffee-roaster",
     "digital-archivist",
-    "document-conservator",
     "drone-pilot",
     "embalmer",
     "fishmonger",
@@ -2085,7 +2082,6 @@
   ],
   "subject.lacquer": [
     "cultural-property-restorer",
-    "document-conservator",
     "urushi-lacquerer"
   ],
   "subject.law": [
