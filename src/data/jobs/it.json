@@ -64,11 +64,11 @@
       ],
       "kanaJa": "でーたせんたーぎじゅつしゃ",
       "emoji": "🗄️",
-      "summaryJa": "サーバーの温度と電源を、24時間管理体制で見張る。",
-      "descriptionJa": "データセンターでサーバーの設置・運用・保守を行う職。年収は求人例で400〜700万円が中心帯で、経験者やチーフクラスはさらに上がる。24時間365日の交代制で、夜勤手当が付く分、若手でも収入を伸ばしやすい。空調・電源の管理と障害時の迅速な対応が仕事の核で、手順書どおりの正確さが求められる。運用経験はサーバーエンジニアやネットワークエンジニアへの転向にも活きる。",
-      "surpriseJa": "データセンター技術者の仕事は「サーバーを動かすこと」より、温度と電源の管理。機器は熱と電力不足に弱いため、障害の多くは空調や電源の異常から始まる。",
-      "aDayJa": "シフトに入り、前任者から障害や作業の引き継ぎを受ける。サーバーの巡回点検と監視画面のチェックを繰り返し、定時のバックアップやログ採取を行う。障害が起きれば手順書に沿って切り分け、復旧後に報告書を書いて次のシフトへ渡す。",
-      "howToBecomeJa": "IT企業やデータセンター運営会社（セコムなど）に就職する。未経験可の監視・運用求人も多く、LPIC・CCNA・基本情報などの資格があると有利。運用経験を積んでサーバー・ネットワークエンジニアやチーフへ進む道がある。",
+      "summaryJa": "データセンターでサーバーなどの機器を設置し、稼働を支える。",
+      "descriptionJa": "データセンター技術者は、施設内のサーバーやネットワーク機器の設置、点検、故障対応などを担当する。機器の状態を確認し、担当範囲に応じて交換や保守を進め、作業内容を記録する。\n\n【分担】機器の保守に加え、電源や冷却設備を担当する場合もある。クラウド上のソフトウェア運用は、物理機器の担当と分かれることがある。交代勤務や待機の有無は、施設の運用体制と求人条件によって異なる。",
+      "surpriseJa": "データセンターが常時稼働していても、全員が同じ交代勤務をするとは限らない。勤務時間と待機当番の有無は、応募先の運用体制を確認したい。",
+      "aDayJa": "【勤務日の例】引継ぎで未完了の作業と機器の状態を確認する。予定された設置や保守を担当し、障害があれば担当チームに状況を共有する。作業結果と残った課題を記録し、次の担当者に引き継ぐ。",
+      "howToBecomeJa": "【学ぶ】サーバー、ネットワーク、機器保守の基礎を学ぶ。ITパスポートや基本情報技術者試験は、ITの知識を整理する際の参考になる。\n\n【応募】運営会社や保守会社の求人で、機器作業と施設設備のどちらを担当するか、必要な経験、交代勤務や待機の条件を確認する。担当業務は会社や施設によって異なる。",
       "tags": [
         "setting.sterile-room",
         "setting.laboratory",
@@ -94,15 +94,27 @@
       "lifecycle": "emerging",
       "sources": [
         {
-          "titleJa": "日本データセンター協会",
-          "url": "https://www.jdcc.or.jp/"
+          "titleJa": "厚生労働省 job tag 運用・管理（IT）",
+          "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail?occupationId=319"
         },
         {
-          "titleJa": "厚生労働省 職業情報提供サイトjob tag",
-          "url": "https://shigoto.mhlw.go.jp/"
+          "titleJa": "Microsoft Service Assurance データセンター運用の役割",
+          "url": "https://learn.microsoft.com/en-us/compliance/assurance/assurance-sovereignty-cloud-operator-access"
+        },
+        {
+          "titleJa": "AWS Japan Data Center Technician 募集例",
+          "url": "https://www.amazon.jobs/jp/jobs/10440143/data-center-technician"
+        },
+        {
+          "titleJa": "IPA 基本情報技術者試験",
+          "url": "https://www.ipa.go.jp/shiken/kubun/fe.html"
+        },
+        {
+          "titleJa": "IPA ITパスポート試験",
+          "url": "https://www.ipa.go.jp/shiken/kubun/ip.html"
         }
       ],
-      "updatedAt": "2026-09-04"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "digital-archivist",
