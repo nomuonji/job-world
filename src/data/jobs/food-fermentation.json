@@ -250,26 +250,24 @@
       ],
       "kanaJa": "たねこうじや",
       "emoji": "🦠",
-      "summaryJa": "味噌も醤油も酒も、この店の菌から始まっている。",
-      "descriptionJa": "麹菌そのものを培養し、酒蔵や味噌蔵に供給する専門業。日本の発酵食品はほぼすべて麹菌から作られるため、種麹屋の菌が全国の醸造現場の出発点になっている。用途ごとに性質の違う菌株を長年にわたって選抜・維持し、雑菌が混入しないよう厳格に管理された室で増やす。国内でこの業を営む会社は十社に満たないとされる。",
-      "surpriseJa": "日本の味噌・醤油・酒のほとんどは、全国でも十社に満たない種麹屋が供給する菌から始まっている。業界では「もやし屋」と呼ばれてきた。",
-      "howToBecomeJa": "種麹製造会社に就職し、微生物の扱いを現場で学ぶ。醸造や農芸化学の素養が求められることが多い。",
+      "summaryJa": "醸造用の麹づくりに使う種麹を製造し、酒蔵や味噌・しょうゆの醸造元などに供給する。",
+      "descriptionJa": "【種麹を供給する】種麹は、麹を作るために使う麹菌の胞子を含む製品。種麹メーカーは用途に応じた製品を醸造元に届ける。醸造元はそれを使って麹を作る場合がある。\n\n【用途と品質を確かめる】メーカーでは、味噌用やしょうゆ用など、用途の異なる製品を扱う。製造や品質管理の担当者が、製品の品質を確認し、取引先の要望に対応することもある。",
+      "surpriseJa": "種麹と麹は役割が違う。種麹は麹づくりの出発点に使われる。しょうゆの醸造では、麹菌に加えて酵母や乳酸菌も発酵や熟成に関わる。",
+      "aDayJa": "【品質管理を担う一例】製品の検査記録と出荷予定を確認し、製造担当者と情報を共有する。醸造元からの問い合わせがあれば、用途と製品の仕様を確かめて対応する。",
+      "howToBecomeJa": "種麹や醸造用の製品を扱うメーカーの採用情報を調べる。製造、品質管理、研究開発など担当によって求められる知識や経験が異なる。食品製造や微生物に関する学びを活かせるか、募集要項で確認する。",
       "tags": [
-        "setting.sterile-room",
         "setting.laboratory",
         "subject.microbe",
         "subject.food",
         "action.nurture",
         "action.sort",
         "action.measure",
-        "sense.smell",
-        "sense.color",
-        "condition.few-practitioners",
         "condition.team",
         "temperament.detail",
         "temperament.repeatable",
         "temperament.curious",
-        "industry.food-fermentation"
+        "industry.food-fermentation",
+        "action.record"
       ],
       "rarity": 5,
       "familiarity": 1,
@@ -283,11 +281,27 @@
       ],
       "sources": [
         {
-          "titleJa": "日本醸造協会",
-          "url": "https://www.jozo.or.jp/"
+          "titleJa": "種麹とは",
+          "publisherJa": "ビオック",
+          "url": "https://www.bioc.co.jp/about_tanekoji/"
+        },
+        {
+          "titleJa": "製品紹介",
+          "publisherJa": "日本醸造工業",
+          "url": "https://www.nihonjouzou.co.jp/products/"
+        },
+        {
+          "titleJa": "しょうゆの製造法",
+          "publisherJa": "農林水産省",
+          "url": "https://www.maff.go.jp/j/syouan/seisaku/c_propanol/soysauce.html"
+        },
+        {
+          "titleJa": "種麹メーカーの仕事",
+          "publisherJa": "三和酒類 koji note",
+          "url": "https://www.sanwa-shurui.co.jp/kojinote/think-koji/dialogue/vol17/"
         }
       ],
-      "updatedAt": "2026-08-06"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "pastry-chef",
