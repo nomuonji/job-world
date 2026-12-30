@@ -913,7 +913,6 @@
     "crane-operator",
     "jockey",
     "long-haul-truck-driver",
-    "power-line-worker",
     "tugboat-captain"
   ],
   "industry.aerospace": [
@@ -1498,7 +1497,6 @@
     "optician",
     "physiotherapist",
     "plumber",
-    "power-line-worker",
     "prosthetist",
     "railway-signal-maintainer",
     "rocket-launch-technician",
