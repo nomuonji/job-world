@@ -117,31 +117,23 @@
       "nameJa": "フォーリーアーティスト",
       "nameEn": "Foley Artist",
       "aliasesJa": [
-        "音響効果技師",
-        "生音効果マン"
+        "生音（なまおと）担当"
       ],
       "kanaJa": "ふぉーりーあーてぃすと",
       "emoji": "👣",
-      "summaryJa": "映像に合う足音を、まったく別のもので作る。",
-      "descriptionJa": "映画やドラマの効果音を、スタジオで実際に音を出して録る仕事。撮影現場で録った音は台詞と雑音が混ざるため、足音や衣擦れ、物を置く音は後から作り直される。素材は本物である必要がなく、雪を踏む音に片栗粉、骨の折れる音にセロリといった置き換えが使われる。映像を見ながら、動きに合わせてその場で音を出す。",
-      "surpriseJa": "映画の足音のほとんどは撮影現場の音ではなく、後日スタジオで人が歩いて録り直したもの。雪を踏む音には片栗粉が使われることが知られている。",
-      "howToBecomeJa": "音響制作会社やポストプロダクションに入り、現場で技術を身につける。",
+      "summaryJa": "映像の動きに合わせ、足音や衣擦れを演じて録る。",
+      "descriptionJa": "【映像に合わせて音を作る】映像を見ながら、人物の足音や服の擦れる音、物を置く音などを体や小道具で演じ、録音する。動きのタイミングに加え、歩く人の様子や場面の意図も音に反映する。\n\n【録音の役割】撮影時の声に動作音が重なった場合、吹き替え用に音を分けるため後から動作音を録ることがある。雨や風などには既存の音源を使う場合もあり、フォーリーは映像に合わせて演じて録る動作音を扱う。",
+      "surpriseJa": "足音は靴や床だけでなく、人物の動き方でも変わる。オーディオテクニカの取材では、演じる人物に応じて靴や体重のかけ方を変え、音の印象を変える例が紹介されている。",
+      "aDayJa": "【収録の一例】編集済みの映像を見て必要な音を一覧にする→床面や靴、小道具を選ぶ→映像に合わせて動き、録音担当と収録する。ヤマハの取材では、音を出す人と操作室の担当者が組む例が示されている。",
+      "howToBecomeJa": "映画制作や音響制作を学び、スタジオで実務を経験する道がある。ヤマハの取材では芸術大学でサウンドデザインに関心を持った人、オーディオテクニカの取材では映画を学び、スタジオ見学で仕事に出会った人が紹介されている。募集条件や担当範囲は制作会社に確認する。",
       "tags": [
-        "setting.backstage",
-        "setting.workshop",
+        "setting.studio",
         "subject.sound",
-        "subject.machine",
         "action.perform",
         "action.record",
-        "action.blend",
         "sense.hearing",
-        "sense.fingertip",
-        "condition.solo",
-        "condition.peak-season",
-        "condition.few-practitioners",
-        "temperament.improvise",
+        "condition.team",
         "temperament.curious",
-        "temperament.quiet-pride",
         "industry.entertainment"
       ],
       "rarity": 5,
@@ -149,11 +141,22 @@
       "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "日本映画テレビ技術協会",
-          "url": "https://www.mpte.jp/"
+          "titleJa": "フォーリーアーティストの仕事",
+          "publisherJa": "ヤマハ",
+          "url": "https://member.jp.yamaha.com/topics/myujin/2025/wm-93568"
+        },
+        {
+          "titleJa": "フォーリーとは？",
+          "publisherJa": "こだまプロダクション",
+          "url": "https://codama.co.jp/foley/foley_info"
+        },
+        {
+          "titleJa": "フォーリーアーティスト小山吾郎インタビュー",
+          "publisherJa": "オーディオテクニカ",
+          "url": "https://www.audio-technica.co.jp/always-listening/articles/goro-koyama/"
         }
       ],
-      "updatedAt": "2026-08-06"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "noh-mask-carver",

@@ -418,7 +418,7 @@
         "混ぜる"
       ],
       "criteriaJa": "複数の素材の比率を決めて一つの性質をつくる場合。",
-      "df": 12
+      "df": 11
     },
     {
       "id": "action.operate-vehicle",
@@ -600,7 +600,7 @@
         "ひとり"
       ],
       "criteriaJa": "一件の仕事を最初から最後まで一人で担う形式が基本の場合。",
-      "df": 49
+      "df": 48
     },
     {
       "id": "condition.team",
@@ -613,7 +613,7 @@
         "協働"
       ],
       "criteriaJa": "複数人の連携がなければ成立しない場合。",
-      "df": 57
+      "df": 58
     },
     {
       "id": "condition.danger",
@@ -639,7 +639,7 @@
         "山がある"
       ],
       "criteriaJa": "年間の一部に業務が極端に集中する場合。",
-      "df": 21
+      "df": 20
     },
     {
       "id": "condition.vehicle-license",
@@ -665,7 +665,7 @@
         "担い手が少ない"
       ],
       "criteriaJa": "従事者が全国で数十人規模、または後継者難が公に語られている場合。",
-      "df": 36
+      "df": 35
     },
     {
       "id": "condition.public-service",
@@ -1040,7 +1040,7 @@
         "手の感覚"
       ],
       "criteriaJa": "目視では分からない差を触覚で判断する場合。手先の器用さ一般ではない。",
-      "df": 86
+      "df": 85
     },
     {
       "id": "sense.color",
@@ -1373,7 +1373,7 @@
       ],
       "criteriaJa": "観客から見えない側で公演を成立させる持ち場である場合。",
       "parentId": "setting.stage",
-      "df": 5
+      "df": 4
     },
     {
       "id": "setting.stage",
@@ -1386,7 +1386,7 @@
         "客前"
       ],
       "criteriaJa": "観客・聴衆の前に出ることが仕事の一部である場合。",
-      "df": 21
+      "df": 20
     },
     {
       "id": "setting.remote-island",
@@ -1508,7 +1508,7 @@
       ],
       "criteriaJa": "音や映像を収録・編集するための空間が職場である場合。",
       "parentId": "setting.workshop",
-      "df": 5
+      "df": 6
     },
     {
       "id": "setting.arena",
@@ -1788,7 +1788,7 @@
         "エンジン"
       ],
       "criteriaJa": "機械を組む・直す・調整する場合。機械を操作するだけでは付けない。",
-      "df": 48
+      "df": 47
     },
     {
       "id": "subject.data",
@@ -2001,7 +2001,7 @@
         "アドリブ"
       ],
       "criteriaJa": "予定外の事態が日常的に起き、その場で判断する必要がある場合。",
-      "df": 30
+      "df": 29
     },
     {
       "id": "temperament.planner",
@@ -2053,7 +2053,7 @@
         "目立たない"
       ],
       "criteriaJa": "成果が他人の名前で世に出る、または誰にも気づかれない仕事である場合。",
-      "df": 54
+      "df": 53
     },
     {
       "id": "temperament.physical",
