@@ -258,32 +258,24 @@
       "nameJa": "舞台照明家",
       "nameEn": "Stage Lighting Designer",
       "aliasesJa": [
-        "照明デザイナー",
-        "照明オペレーター"
+        "舞台照明プランナー",
+        "照明デザイナー"
       ],
       "kanaJa": "ぶたいしょうめいか",
       "emoji": "💡",
-      "summaryJa": "見せる場所ではなく、見せない場所を決めている。",
-      "descriptionJa": "舞台や公演の照明を設計し、本番で操作する仕事。明るくする作業に見えて、実際には観客の視線をどこへ向けるかを決める仕事で、暗くする判断のほうが多い場面もある。仕込みでは重い機材を吊り、位置と角度を追い込む肉体労働が続く。本番中は台本と音楽に合わせて、秒単位で明かりを切り替えていく。",
-      "surpriseJa": "舞台照明の仕事は明かりを当てることより、どこを暗いままにしておくかを決めることに近い。観客が見る場所は、照らされた範囲によって指定されている。",
-      "howToBecomeJa": "照明会社や劇場に入り、仕込みの現場から経験を積む。舞台照明の技能認定制度がある。",
+      "summaryJa": "台本と稽古から、場面ごとの光と切り替えの合図を設計する。",
+      "descriptionJa": "【照明を計画する】台本を読み、演出家や舞台美術の担当と場面の意図を共有する。舞台のどこに、どんな色や強さの光を当てるかを考え、照明の位置を記した仕込図を作る。\n\n【稽古で確かめる】松竹の劇場の例では、通し稽古を見ながら明かりを変える合図を台本に記し、初日前まで図面と合図を調整する。プランナーが考えた内容を調光担当がシステムに記憶させ、本番で灯りを調節する分業もある。",
+      "surpriseJa": "照明を当てない範囲も演出に関わる。よしもとブロードテックの例では、照らす場所と光が当たらない場所を確認し、場面ごとの明かりを照明卓に保存して本番に使う。",
+      "aDayJa": "【公演準備の一例】台本を読み演出と相談→照明の位置や場面の案を図面にまとめる→稽古で光の変化と合図を確かめる→本番の担当に共有する。作品や劇場によって、設計と操作を同じ人が担う場合もある。",
+      "howToBecomeJa": "照明会社や劇場で照明操作を学び、助手などを経てプランナーになる例がある。松竹の取材では専門学校で学び、照明会社を経て設計を担当した人が紹介されている。採用条件や担当範囲は会社ごとに確認する。",
       "tags": [
+        "setting.stage",
         "setting.backstage",
-        "setting.high-place",
         "subject.light",
-        "subject.machine",
         "action.design",
-        "action.assemble",
-        "action.perform",
         "sense.color",
-        "sense.stamina",
-        "sense.tilt",
-        "condition.night-shift",
         "condition.team",
-        "condition.travel",
         "temperament.aesthetic",
-        "temperament.improvise",
-        "temperament.quiet-pride",
         "industry.entertainment"
       ],
       "rarity": 3,
@@ -291,11 +283,22 @@
       "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "公益社団法人 日本照明家協会",
-          "url": "https://www.jald.jp/"
+          "titleJa": "歌舞伎・演劇の世界 照明プランナー",
+          "publisherJa": "松竹",
+          "url": "https://www.shochiku.co.jp/play/enjoy/interview/vol11-1/"
+        },
+        {
+          "titleJa": "照明の仕事と流れ",
+          "publisherJa": "よしもとブロードテック",
+          "url": "https://www.yoshimoto-broad-tech.jp/recruit/case/light.html"
+        },
+        {
+          "titleJa": "照明係 社員紹介",
+          "publisherJa": "宝塚舞台",
+          "url": "https://www.takarazuka-butai.co.jp/recruit/interview09.html"
         }
       ],
-      "updatedAt": "2026-08-06"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "stagehand",
