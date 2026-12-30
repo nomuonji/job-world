@@ -7,32 +7,26 @@
       "nameEn": "Buddhist Monk",
       "aliasesJa": [
         "お坊さん",
-        "住職",
         "修行僧"
       ],
       "kanaJa": "そうりょ",
       "emoji": "🕯️",
-      "summaryJa": "読経という反復で、遺された人に祈りのかたちを渡す。",
-      "descriptionJa": "寺院に属して読経や法要を執り行う職。葬儀や法事では、亡くなった人の冥福を祈るためのお経を唱え、遺族の心を落ち着かせる役割を担う。寺の運営や檀家との付き合い、地域行事への参加も仕事に含まれる。宗派によって作法が異なり、修行の内容も異なる。朝のお勤めから檀家の相談、葬儀の導師まで、寺を拠点に地域の生活と深く関わる。お経を唱えるだけでなく、寺の行事や境内の管理も日常の仕事に含まれる。",
-      "surpriseJa": "僧侶のお経は「聞くため」ではなく「行うため」に唱えられている。意味を言葉で説明するより、声と作法の反復によって祈りを成立させる世界があり、読経の正確さが重視される。",
-      "howToBecomeJa": "仏教系の大学や専門道場で修行を積み、所属寺院や宗派の承認を受ける。",
+      "summaryJa": "寺院や地域などで法要や法話を担い、仏教の教えを伝える。",
+      "descriptionJa": "【法要と法話】葬儀や年忌法要で読経や儀式を勤め、参列者に仏教の教えを話すことがある。法要の意味や作法は宗派によって異なり、亡き人を偲ぶ機会にも、生きている人が教えを聴く機会にもなる。\n\n【寺院での仕事】寺院を預かる住職は、法要に加えて寺務や境内の管理、門徒・檀家との連絡なども担う。僧侶全員が住職というわけではなく、所属先や役割によって仕事は変わる。",
+      "surpriseJa": "経を読むことには、宗派ごとに異なる意味づけがある。浄土真宗本願寺派の僧侶による解説では、法事は今を生きる人が教えを聴く縁としても語られる。",
+      "aDayJa": "【寺院で法要を勤める一例】法要の予定や参列者との連絡を確認し、本堂を整える。読経や法話を勤め、終わった後に次の法要の日程などを寺の関係者と調整する。",
+      "howToBecomeJa": "所属を希望する宗派の窓口や寺院に、得度や必要な研修、手続きを確認する。例えば浄土真宗本願寺派では、所属寺院の住職の同意を得て講習会や考査に申し込む手続きがある。認定される教育機関で学んだ場合などには免除規定もある。",
       "tags": [
         "setting.temple",
-        "setting.stage",
         "subject.text",
-        "subject.deceased",
         "subject.sound",
-        "action.perform",
-        "action.record",
-        "action.soothe",
         "sense.hearing",
         "sense.stillness",
-        "condition.public-service",
-        "condition.solo",
         "temperament.repeatable",
         "temperament.quiet-pride",
         "temperament.listener",
-        "industry.ceremony"
+        "industry.ceremony",
+        "action.teach"
       ],
       "rarity": 3,
       "familiarity": 5,
@@ -46,11 +40,22 @@
       ],
       "sources": [
         {
-          "titleJa": "全日本仏教会",
-          "url": "https://www.jbf.ne.jp/"
+          "titleJa": "誰のため？「必ず救う」という願いを知らされる",
+          "publisherJa": "浄土真宗本願寺派",
+          "url": "https://www.hongwanji.or.jp/mioshie/story/002960.html"
+        },
+        {
+          "titleJa": "亡き人に届ける言葉「お経」をとなえる",
+          "publisherJa": "浄土宗",
+          "url": "https://jodo.or.jp/newspaper/special/2121/"
+        },
+        {
+          "titleJa": "2026年度 得度講習会・得度考査・得度習礼について",
+          "publisherJa": "浄土真宗本願寺派",
+          "url": "https://www.hongwanji.or.jp/news/cat4/002782.html"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "embalmer",
