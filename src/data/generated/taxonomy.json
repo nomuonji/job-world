@@ -652,7 +652,7 @@
         "潜水士免許"
       ],
       "criteriaJa": "運転・操縦・潜水などの専門免許が業務の前提である場合。",
-      "df": 6
+      "df": 5
     },
     {
       "id": "condition.few-practitioners",
@@ -1066,7 +1066,7 @@
         "歪み"
       ],
       "criteriaJa": "ミリ単位の傾き・歪みを目で捉えることが要る場合。",
-      "df": 25
+      "df": 24
     },
     {
       "id": "sense.balance",
