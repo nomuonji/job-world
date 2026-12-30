@@ -216,16 +216,16 @@
       "nameJa": "ペネトレーションテスター",
       "nameEn": "Penetration Tester",
       "aliasesJa": [
-        "セキュリティエンジニア",
-        "ホワイトハッカー"
+        "侵入テスト担当",
+        "脆弱性診断担当"
       ],
       "kanaJa": "ぺねとれーしょんてすたー",
       "emoji": "🛡️",
-      "summaryJa": "許可を得たうえで、システムに実際に攻撃してみる。",
-      "descriptionJa": "企業のシステムに、許可を得て実際に攻撃を仕掛ける職。年収はNRIセキュアの求人で年俸790万円以上、GMOイエラエで予定年収600〜1,200万円など高水準で、セキュリティ人材の不足を背景に需要は強い。見つけた脆弱性は報告書にまとめて修正の優先度まで提案する。攻撃手法の進化を追い続ける学習負荷は高いが、フルリモートや裁量労働の現場も多い。",
-      "surpriseJa": "ペネトレーションテスターはシステムに実際に攻撃を仕掛けるが、その攻撃は必ず契約で許可されている。許可なく行えば、どんな目的でも犯罪になる。",
-      "aDayJa": "対象システムの情報を集めて攻撃シナリオを立て、診断ツールと手動の両方で脆弱性を探す。見つけた弱点は再現手順つきで記録し、報告書にまとめて顧客に説明する。合間にCTFや最新手法の研究をして腕を磨く。",
-      "howToBecomeJa": "開発・運用の実務を経てセキュリティ企業（NRIセキュア、GMOイエラエなど）や事業会社のセキュリティ部門に入る。OSCP・CISSP・情報処理安全確保支援士などの資格と、CTFの実績が評価される。",
+      "summaryJa": "合意した範囲で情報システムを検査し、見つかった弱点を報告する。",
+      "descriptionJa": "【検査の役割】依頼者と対象や目的、実施条件を確認し、許可された範囲でシステムの安全性を評価する。結果を整理して、依頼者が対策を検討できるよう報告する。\n\n【関係者との調整】対象システムの運用や影響に関わる事項を関係者と確認する。業務の範囲や分担は案件によって異なる。",
+      "surpriseJa": "検査の許可は、対象や実施範囲を関係者と確かめるために重要。無許可の行為がどの法令に該当するかは、具体的な行為と条件によって判断される。",
+      "aDayJa": "【案件の一例】依頼内容と実施条件を確認し、合意した範囲で検査を進める。記録を整理して結果を報告し、対策の検討に必要な情報を伝える。",
+      "howToBecomeJa": "【仕事を探す】セキュリティ企業や事業会社で、脆弱性診断やセキュリティ評価の求人を調べる。検査、報告、顧客との調整のうち、担当範囲を確認する。\n\n【学ぶ内容を確かめる】情報システムの基礎に加え、診断業務、評価、報告、関係法令の知識が求められる。必要な経験や資格は募集先ごとに調べる。",
       "tags": [
         "setting.desk",
         "setting.laboratory",
@@ -236,10 +236,6 @@
         "action.diagnose",
         "action.record",
         "sense.stillness",
-        "sense.hearing",
-        "condition.freelance",
-        "condition.certification",
-        "condition.solo",
         "temperament.curious",
         "temperament.improvise",
         "temperament.quiet-pride",
@@ -250,15 +246,22 @@
       "lifecycle": "emerging",
       "sources": [
         {
-          "titleJa": "情報処理推進機構",
-          "url": "https://www.ipa.go.jp/"
+          "titleJa": "セキュリティエキスパート（脆弱性診断）",
+          "publisherJa": "厚生労働省 job tag",
+          "url": "https://shigoto.mhlw.go.jp/Occupation/Detail?occupationId=520"
         },
         {
-          "titleJa": "JNSA セキュリティ求人動向",
-          "url": "https://www.jnsa.org/"
+          "titleJa": "不正アクセス行為の禁止等に関する法律",
+          "publisherJa": "e-Gov法令検索",
+          "url": "https://laws.e-gov.go.jp/law/411AC0000000128"
+        },
+        {
+          "titleJa": "サイバーセキュリティ関係法令Q&Aハンドブック",
+          "publisherJa": "内閣サイバーセキュリティセンター",
+          "url": "https://security-portal.cyber.go.jp/guidance/law-handbook/v2-13.html"
         }
       ],
-      "updatedAt": "2026-09-04"
+      "updatedAt": "2026-12-29"
     }
   ]
 }
