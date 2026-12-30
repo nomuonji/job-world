@@ -504,14 +504,15 @@
       "nameEn": "Saddler",
       "aliasesJa": [
         "鞍職人",
-        "馬具職"
+        "馬具製造職"
       ],
       "kanaJa": "ばぐしょくにん",
       "emoji": "🐎",
-      "summaryJa": "馬の背に合うよう、革を削って曲げて作る。",
-      "descriptionJa": "馬に付ける鞍や手綱などの馬具を作る職。馬の背の形は個体差が大きく、鞍が合わないと馬に痛みが生じる。革を湿らせて木型に当て、乾かして形を固定する革細工の技術を中心に作られる。乗馬や競馬、祭りの馬などの需要で、現在も少数の職人が残る。競馬場や乗馬クラブでは馬の背の変化に合わせて鞍の調整も行う。一本の革を選ぶところから始まり、使用される用途に合わせて厚さや強度を変えて仕上げる。",
-      "surpriseJa": "馬具職人の一番の作業は革を「乾かしながら形を作る」こと。湿らせた革は形を自由に変えられるが、乾くと固定される。この性質を利用して馬の背に合わせた鞍が作られる。",
-      "howToBecomeJa": "馬具工房に弟子入りして革の扱いを学ぶ。乗馬クラブや競馬場の整備から関わる場合もある。",
+      "summaryJa": "鞍や手綱などの馬具を作り、革の縫製や組み立てを担う。",
+      "descriptionJa": "【鞍を作る】鞍は革だけで形を保つとは限らず、鞍骨を土台にする製品がある。職人は革を裁ち、部品を組み合わせ、手縫いやミシンで縫い合わせる。\n\n【用途と安全】乗馬用でも用途によって鞍の形は異なる。馬の背や乗り手との適合、縫い目や部品の状態は安全に関わる。製作と修理の担当範囲は工房によって変わる。",
+      "surpriseJa": "鞍づくりでは革の加工に加え、鞍骨や各部品の組み立ても重要。革を張った部分と荷重のかかる縫い目では、仕上げ方が異なる。",
+      "aDayJa": "【製作の一例】受注した鞍の仕様を確認し、革を裁って部品を縫い合わせ、組み立てと仕上げを確かめる。工程の分担は製造所や製品によって異なる。",
+      "howToBecomeJa": "【仕事を探す】馬具メーカーや工房の採用情報を調べ、鞍づくり、革製品の製作、修理のどれを担当するか確認する。革の加工経験を生かして転職した職人の例もある。",
       "tags": [
         "setting.workshop",
         "subject.animal",
@@ -523,23 +524,31 @@
         "sense.fingertip",
         "sense.fine-motor",
         "sense.tilt",
-        "condition.apprenticeship",
-        "condition.few-practitioners",
-        "condition.solo",
         "temperament.repeatable",
         "temperament.quiet-pride",
         "industry.craft"
       ],
       "rarity": 5,
       "familiarity": 1,
-      "lifecycle": "declining",
+      "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "日本馬具研究会",
-          "url": "https://www.japan-bagu.jp/"
+          "titleJa": "Reiz オールパーパスⅡ（総合鞍）",
+          "publisherJa": "ソメスサドル",
+          "url": "https://www.somes.co.jp/blog/41582/"
+        },
+        {
+          "titleJa": "好きなものが、重なる場所へ。",
+          "publisherJa": "ソメスサドル",
+          "url": "https://www.somes.co.jp/blog/46501/"
+        },
+        {
+          "titleJa": "乗馬用品・馬具の製作",
+          "publisherJa": "ライディングショップ池上",
+          "url": "https://www.bagu.net/seisaku.html"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "shoemaker",
