@@ -367,6 +367,7 @@
     "substation-engineer",
     "subtitle-translator",
     "taxonomist",
+    "veterinarian",
     "voice-actor",
     "wedding-planner"
   ],
@@ -391,7 +392,6 @@
     "sword-polisher",
     "tree-doctor",
     "underwater-welder",
-    "veterinarian",
     "wildlife-rehabilitator",
     "wind-turbine-technician"
   ],
@@ -704,7 +704,6 @@
     "sushi-chef",
     "train-driver",
     "tugboat-captain",
-    "veterinarian",
     "weather-forecaster",
     "wedding-planner"
   ],
@@ -713,8 +712,7 @@
     "detective",
     "medical-examiner",
     "mountain-rescue",
-    "power-plant-operator",
-    "veterinarian"
+    "power-plant-operator"
   ],
   "condition.peak-season": [
     "animator",
@@ -1286,7 +1284,6 @@
     "tree-doctor",
     "underwater-welder",
     "urushi-lacquerer",
-    "veterinarian",
     "washi-papermaker",
     "wig-maker"
   ],
@@ -1325,7 +1322,6 @@
     "sumo-referee",
     "train-driver",
     "tree-doctor",
-    "veterinarian",
     "voice-actor",
     "wedding-planner"
   ],
@@ -1366,7 +1362,6 @@
     "sewer-pipe-inspector",
     "sommelier",
     "tea-master",
-    "veterinarian",
     "winemaker",
     "zookeeper"
   ],
@@ -2026,7 +2021,6 @@
     "stunt-person",
     "sumo-referee",
     "tattoo-artist",
-    "veterinarian",
     "wig-maker"
   ],
   "subject.lacquer": [
@@ -2106,7 +2100,6 @@
     "tattoo-artist",
     "train-driver",
     "tugboat-captain",
-    "veterinarian",
     "wind-turbine-technician"
   ],
   "subject.metal": [
@@ -2517,6 +2510,7 @@
     "sommelier",
     "special-needs-teacher",
     "speech-therapist",
+    "veterinarian",
     "wedding-planner"
   ],
   "temperament.physical": [
@@ -2738,7 +2732,6 @@
     "sewer-pipe-inspector",
     "stunt-person",
     "sumo-referee",
-    "underwater-welder",
-    "veterinarian"
+    "underwater-welder"
   ]
 }

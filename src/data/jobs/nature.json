@@ -390,45 +390,50 @@
       ],
       "kanaJa": "じゅういし",
       "emoji": "🐕",
-      "summaryJa": "言葉で言えない患者の不調を、観察と検査で突き止める。",
-      "descriptionJa": "動物の診療を担う国家資格職。動物は言葉で症状を伝えられないため、飼い主からの聞き取りと観察、検査で判断する。犬や猫の小動物診療が一般的だが、畜産動物や野生動物を診る獣医師もいる。年収は令和7年賃金構造基本統計で平均約681万円が目安だが、動物病院の勤務医は300万円台からと幅が大きく、公務員・共済・開業で水準が異なる。昼夜を問わない往診や急患対応があり、体力と判断力が求められる。",
-      "surpriseJa": "獣医師が一番苦労するのは動物の診察ではなく、動物の様子を伝える飼い主の言葉を「そのまま受け取らない」こと。観察と検査で情報の裏を取るのが仕事になる。",
-      "aDayJa": "朝に回診で入院動物の状態を確認し、午前は外来診療で検査と診断・投薬を行う。午後は手術や往診に出て、夕方に戻ってカルテを書き、飼い主に経過を説明する。夜間は当番制で急患に対応する。",
-      "howToBecomeJa": "大学の獣医学科（6年）を卒業し、農林水産省の獣医師国家試験に合格して免許を登録する。就職先は動物病院、家畜診療所（NOSAIなど）、家畜保健衛生所・食肉衛生検査所などの公務員、製薬・飼料メーカー、動物園など。",
+      "summaryJa": "動物の診療や健康管理の指導を担い、公衆衛生や家畜衛生にも関わる。",
+      "descriptionJa": "【診療で情報を集める】動物病院では、飼い主から食欲や行動の変化を聞き、動物を診察して必要な検査を行う。結果を踏まえて治療方針を説明し、飼育や予防についても相談を受ける。\n\n【働く場所で変わる仕事】家畜の診療では農場を訪ねる場合がある。公務員の獣医師は食肉の安全確保や動物由来の感染症対策などを担当することもある。動物病院での一日がすべての獣医師に当てはまるわけではない。",
+      "surpriseJa": "飼い主の話は、動物の状態を知る大切な手がかりになる。診察や検査の結果と照らして考え、分かったことを飼い主に伝える。",
+      "aDayJa": "【動物病院の一例】入院中の動物の状態を確認し、外来では飼い主の話を聞いて診察する。検査結果や治療方針を説明し、診療の記録を残す。手術や夜間対応の有無は勤務先や担当によって異なる。",
+      "howToBecomeJa": "日本では、一般に大学の6年間の獣医学教育を履修し、獣医師国家試験に合格した後、免許を申請する。名簿への登録を経て獣医師として働く資格を得る。臨床、公衆衛生、家畜衛生などで就職先と採用条件が異なる。",
       "tags": [
         "setting.hospital",
         "setting.outdoors",
         "setting.farm",
         "subject.animal",
-        "subject.human-body",
-        "subject.machine",
         "action.diagnose",
-        "action.restore",
         "action.measure",
-        "sense.fingertip",
-        "sense.hearing",
-        "sense.smell",
         "condition.national-license",
-        "condition.night-shift",
-        "condition.on-call",
         "temperament.improvise",
-        "temperament.unflinching",
-        "industry.nature"
+        "industry.nature",
+        "temperament.listener",
+        "action.record"
       ],
       "rarity": 2,
       "familiarity": 5,
       "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "日本獣医師会",
-          "url": "https://nichiju.lin.gr.jp/"
+          "titleJa": "獣医師、獣医療",
+          "publisherJa": "農林水産省",
+          "url": "https://www.maff.go.jp/j/syouan/tikusui/zyui/index.html"
         },
         {
-          "titleJa": "厚生労働省 職業情報提供サイトjob tag 獣医師",
-          "url": "https://shigoto.mhlw.go.jp/"
+          "titleJa": "獣医師になるには",
+          "publisherJa": "日本獣医師会",
+          "url": "https://jvma-vet.jp/works/becomeveterinarian.html"
+        },
+        {
+          "titleJa": "公衆衛生獣医師とは",
+          "publisherJa": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/phv.html"
+        },
+        {
+          "titleJa": "病気から守るために 獣医師",
+          "publisherJa": "農林水産省",
+          "url": "https://www.maff.go.jp/j/pr/aff/2002/spe1_03.html"
         }
       ],
-      "updatedAt": "2026-09-04"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "wildlife-rehabilitator",
