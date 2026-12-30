@@ -620,8 +620,7 @@
     "taxonomist",
     "typeface-designer",
     "washi-papermaker",
-    "wig-maker",
-    "winemaker"
+    "wig-maker"
   ],
   "condition.freelance": [
     "animator",
@@ -769,8 +768,7 @@
     "sake-brewmaster",
     "salt-maker",
     "sericulturist",
-    "washi-papermaker",
-    "winemaker"
+    "washi-papermaker"
   ],
   "condition.solo": [
     "actuary",
