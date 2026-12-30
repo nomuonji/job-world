@@ -370,33 +370,25 @@
       "nameJa": "養蚕家",
       "nameEn": "Silkworm Raiser",
       "aliasesJa": [
-        "蚕の飼育",
-        "繭生産"
+        "養蚕農家"
       ],
       "kanaJa": "ようさんか",
       "emoji": "🐛",
-      "summaryJa": "繭を作るまでに、蚕が食べる桑の量を追いかける。",
-      "descriptionJa": "蚕を飼育して繭を生産する仕事。蚕は桑の葉だけを食べ、約一か月で繭を作る。飼育中は温度と湿度の管理が必要で、糞や食べ残しの掃除も欠かせない。養蚕はかつて日本の主要産業だったが、現在は従事者が激減している。近年は国内生産の見直しで、繭から糸を作る伝統技術の継承が注目されている。",
-      "surpriseJa": "養蚕は蚕が繭を作るまでの約一か月、毎日餌を与え続ける重労働。かつては日本の家庭で養蚕が行われ、繭は絹の原料として国内の主要な輸出品だった。",
-      "howToBecomeJa": "養蚕を営む家に継ぐか、自治体や研究機関の指導を受けて新規に始める。",
+      "summaryJa": "蚕を育て、繭を取り出して出荷する。",
+      "descriptionJa": "【繭を生産する】蚕を育て、繭を収穫して出荷する。群馬県の例では、病気に弱い稚蚕を共同飼育所で人工飼料を使って育て、その後は農家が桑の葉を与えて育てる。農家は餌にする桑の栽培や収穫も担う。\n\n【繭を収穫する時期】蚕が繭を作る段階になると、繭を作る枠の蔟（まぶし）に移す。繭を取り出す前に、いくつかの繭を開き、中の蛹の状態を確認する。蛹がまだ若いと、取り出す際に繭を汚すことがある。",
+      "surpriseJa": "繭を取り出す時期は、表面から見える繭のでき上がりだけでは決められない。群馬県立日本絹の里の紹介では、繭を開いて中の蛹の状態を確かめてから、繭かきを行っている。",
+      "aDayJa": "【飼育から出荷の一例】桑を収穫して蚕に与える→繭を作る段階の蚕を蔟へ移す→繭の中を確かめて取り出す→出荷所で選別・計量する。出荷後の繭から糸を取る工程は製糸に当たる。",
+      "howToBecomeJa": "新しく養蚕を始めたい人向けに、群馬県の蚕糸技術センターは相談を受け付けている。ぐんま養蚕学校では基礎知識や支援策を学ぶ講座が案内され、飼育や桑収穫の実習も予定されている。募集時期や支援条件は県の案内で確認する。",
       "tags": [
         "setting.farm",
-        "setting.workshop",
         "subject.animal",
         "subject.plant",
-        "subject.textile",
         "action.nurture",
-        "action.clean-up",
         "action.sort",
-        "sense.smell",
-        "sense.fingertip",
         "sense.stamina",
         "condition.seasonal",
-        "condition.few-practitioners",
-        "condition.apprenticeship",
         "temperament.repeatable",
         "temperament.physical",
-        "temperament.quiet-pride",
         "industry.primary"
       ],
       "rarity": 5,
@@ -404,11 +396,27 @@
       "lifecycle": "declining",
       "sources": [
         {
-          "titleJa": "農林水産省 養蚕",
-          "url": "https://www.maff.go.jp/"
+          "titleJa": "蚕の人工飼料",
+          "publisherJa": "群馬県蚕糸技術センター",
+          "url": "https://www.pref.gunma.jp/page/102389.html"
+        },
+        {
+          "titleJa": "シルクの川",
+          "publisherJa": "群馬県立日本絹の里",
+          "url": "https://www.nippon-kinunosato.or.jp/permanent/river/"
+        },
+        {
+          "titleJa": "ぐんま養蚕学校 基礎講座",
+          "publisherJa": "群馬県",
+          "url": "https://www.pref.gunma.jp/site/houdou/787728.html"
+        },
+        {
+          "titleJa": "新規養蚕参入の相談窓口",
+          "publisherJa": "群馬県",
+          "url": "https://www.pref.gunma.jp/page/20734.html"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     }
   ]
 }
