@@ -238,10 +238,11 @@
       ],
       "kanaJa": "しんごうほあんそうちぎじゅつしゃ",
       "emoji": "🚥",
-      "summaryJa": "電車の衝突を防ぐ信号の仕組みを、夜間に保守する。",
-      "descriptionJa": "鉄道の信号や踏切、列車の位置を検知する装置を保守する職。列車の安全は信号機が正しく働くことで成り立っているため、装置の点検は欠かせない。作業の多くは列車が走っていない夜間に行われる。信号の不具合は事故に直結するため、動作確認を繰り返す。点検作業は電車が通らない時間帯に行われるため、計画と段取りが重要になる。交換した装置の動作を確認して、次の列車が安全に走れることを確かめる。",
-      "surpriseJa": "鉄道の信号は「信号機そのもの」より、列車がどこにいるかを検知する装置の保守が重要。列車の位置を正確に把握できないと、同じ線路に別の列車が入って衝突する。",
-      "howToBecomeJa": "鉄道会社に就職し、信号保安装置の技術研修を受ける。",
+      "summaryJa": "信号機や踏切などの保安装置を点検し、故障時は関係者と連携して復旧に携わる。",
+      "descriptionJa": "【日々の点検】鉄道の信号機や踏切など、列車の安全な運行を支える設備を検査し、状態を記録する。鉄道会社では設備の更新計画や工事の管理を担当する場合もある。\n\n【故障への対応】不具合が起きたときは、運行を管理する部署や現場の担当者と情報を共有し、原因の確認や修繕に携わる。担当範囲は鉄道会社と協力会社で異なる。",
+      "surpriseJa": "信号の点検はすべて夜間に行うわけではない。日中にも実施できる点検があり、列車の運行中にできない作業は夜間の限られた時間に計画する例がある。",
+      "aDayJa": "【日勤の一例】朝に作業内容を確認し、現場の設備を点検して結果を記録する。帰社後は報告や次の作業の準備を進める。\n\n【夜間作業の一例】関係者と作業内容を事前に確認し、決められた時間内に作業を終えられるよう連携する。勤務時間は設備や担当業務によって異なる。",
+      "howToBecomeJa": "鉄道会社の電気・信号系の技術職や、鉄道設備を扱う協力会社で働く道がある。入社後は設備の知識や鉄道現場の安全ルールを学ぶ。募集分野や担当業務によって応募条件や必要な教育が異なるため、各社の採用案内を確認する。",
       "tags": [
         "setting.underground",
         "setting.outdoors",
@@ -252,11 +253,7 @@
         "action.restore",
         "action.measure",
         "action.record",
-        "sense.hearing",
-        "sense.night-vision",
-        "sense.tilt",
         "condition.night-shift",
-        "condition.national-license",
         "condition.team",
         "temperament.detail",
         "temperament.repeatable",
@@ -268,11 +265,22 @@
       "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "日本鉄道技術協会",
-          "url": "https://www.rtri.or.jp/"
+          "titleJa": "列車制御システム・エネルギー・情報通信",
+          "publisherJa": "JR東日本",
+          "url": "https://www.jreast.co.jp/recruit/ebook/traincontrol/pageindices/index10.html"
+        },
+        {
+          "titleJa": "電気部門 業務紹介",
+          "publisherJa": "阪急電鉄",
+          "url": "https://dentetsu.hankyu.co.jp/jinji/tech/denki/"
+        },
+        {
+          "titleJa": "各種業務内容",
+          "publisherJa": "道南いさりび鉄道",
+          "url": "https://www.shr-isaribi.jp/company/recruit/gyoumu/"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "train-driver",
