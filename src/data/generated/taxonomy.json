@@ -561,7 +561,7 @@
         "農閑期"
       ],
       "criteriaJa": "働く時期が季節で区切られている場合。",
-      "df": 22
+      "df": 21
     },
     {
       "id": "condition.night-shift",
@@ -665,7 +665,7 @@
         "担い手が少ない"
       ],
       "criteriaJa": "従事者が全国で数十人規模、または後継者難が公に語られている場合。",
-      "df": 33
+      "df": 32
     },
     {
       "id": "condition.public-service",
