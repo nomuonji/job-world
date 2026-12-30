@@ -77,29 +77,22 @@
       ],
       "kanaJa": "ひゃっかてんばいやー",
       "emoji": "🛍️",
-      "summaryJa": "客の未来の好みを予想して、商品を仕入れに回る。",
-      "descriptionJa": "百貨店や小売店で仕入れる商品を決める職。売り場の売れ行きを見て、客が次に買いたいものを予想し、仕入れ先と交渉する。仕入れの判断を間違えると商品が売れ残り、店の在庫と利益に影響する。流行の把握と、売れる価格の感覚が求められる。売り場の担当と相談して、売れ筋と季節のバランスを考えて仕入れる。売上データを確認しながら、次のシーズンの計画を立てる。",
-      "surpriseJa": "バイヤーが仕入れるのは「今売れているもの」ではなく「次に売れるもの」。仕入れから店頭に並ぶまでに時間がかかるため、未来の流行を読むことが仕事になる。",
-      "howToBecomeJa": "百貨店や小売企業の採用試験に合格し、売り場での経験を積んでバイヤーになる。",
+      "summaryJa": "売場の実績と取引先の提案から、品揃えを組み立てる。",
+      "descriptionJa": "【仕入れと売場】百貨店の売場で扱う商品や数量を検討し、取引先と条件を相談する。売上や販売員の話を手がかりに、次の販売計画を立てる。百貨店が商品を仕入れる売場と、ブランドショップの運営を調整する担当では、買い付けへの関わり方が異なる場合がある。\n\n【担当の違い】松屋銀座のバイヤーへの取材では、売場担当が品物や数量を選ぶ仕事と、ショップ担当が新作を用意する時期を取引先と調整する仕事が紹介されている。売場の形態を確かめると、同じ肩書でも何を決める役割かが見えやすい。",
+      "surpriseJa": "商品を選ぶ判断には、売上の数字と売場で聞いた要望の両方が使われる。福田屋百貨店の婦人服担当の例では、年間の売上・仕入れ予算を作り、次の季節の展示会で発注し、納品後は販売員と陳列する。",
+      "aDayJa": "【婦人服担当の一例】売場スタッフと売れ筋や客の要望を確認→展示会で次の季節の商品を見て発注→納品後に売場で陳列。出張日は展示会を回り、社内では予算や売上を確認する。担当する売場や時期で予定は変わる。",
+      "howToBecomeJa": "厚生労働省の職業情報では、バイヤーを含むマーチャンダイザーに特定の学歴や資格は問われないと説明している。売場で接客や運営を経験し、仕入れの補助などを経て担当になる例がある。採用条件や配属の流れは企業ごとに確認する。",
       "tags": [
-        "setting.arena",
         "setting.desk",
-        "setting.outdoors",
         "subject.money",
         "subject.data",
-        "subject.textile",
         "action.negotiate",
-        "action.diagnose",
-        "action.record",
         "sense.color",
-        "sense.stillness",
-        "sense.tilt",
         "condition.travel",
         "condition.peak-season",
         "condition.team",
         "temperament.planner",
         "temperament.curious",
-        "temperament.aesthetic",
         "industry.retail"
       ],
       "rarity": 2,
@@ -107,11 +100,22 @@
       "lifecycle": "established",
       "sources": [
         {
-          "titleJa": "日本百貨店協会",
-          "url": "https://www.depart.or.jp/"
+          "titleJa": "マーチャンダイザー、バイヤー",
+          "publisherJa": "厚生労働省 job tag",
+          "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/544"
+        },
+        {
+          "titleJa": "バイヤー対談「モノ選びの軸とこだわり」",
+          "publisherJa": "松屋銀座",
+          "url": "https://ginza100th-matsuya.com/post/96/"
+        },
+        {
+          "titleJa": "婦人服バイヤーの仕事",
+          "publisherJa": "福田屋百貨店",
+          "url": "https://www.fukudaya.net/recruit/voice_05.html"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "fishmonger",

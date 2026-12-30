@@ -212,7 +212,7 @@
         "採録"
       ],
       "criteriaJa": "後から参照される形で残すことが成果物である場合。",
-      "df": 50
+      "df": 49
     },
     {
       "id": "action.translate",
@@ -277,7 +277,7 @@
         "査定"
       ],
       "criteriaJa": "状態を観察して正体や価値を判定する場合。",
-      "df": 33
+      "df": 32
     },
     {
       "id": "action.nurture",
@@ -1066,7 +1066,7 @@
         "歪み"
       ],
       "criteriaJa": "ミリ単位の傾き・歪みを目で捉えることが要る場合。",
-      "df": 28
+      "df": 27
     },
     {
       "id": "sense.balance",
@@ -1105,7 +1105,7 @@
         "動かない"
       ],
       "criteriaJa": "同じ姿勢を保ち続けることが作業条件である場合。",
-      "df": 44
+      "df": 43
     },
     {
       "id": "sense.night-vision",
@@ -1159,7 +1159,7 @@
         "屋外作業"
       ],
       "criteriaJa": "天候が仕事の可否や進み方を左右する場合に付ける。移動中に外を通るだけでは付けない。",
-      "df": 61
+      "df": 60
     },
     {
       "id": "setting.mountain",
@@ -1386,7 +1386,7 @@
         "客前"
       ],
       "criteriaJa": "観客・聴衆の前に出ることが仕事の一部である場合。",
-      "df": 22
+      "df": 21
     },
     {
       "id": "setting.remote-island",
@@ -1522,7 +1522,7 @@
       ],
       "criteriaJa": "競技場・ライブ会場など、大規模な催しが開かれる場所が職場である場合。",
       "parentId": "setting.stage",
-      "df": 5
+      "df": 4
     },
     {
       "id": "setting.farm",
@@ -1563,7 +1563,7 @@
         "作物"
       ],
       "criteriaJa": "生きた植物を育てる・切る・見立てる場合。",
-      "df": 46
+      "df": 45
     },
     {
       "id": "subject.microbe",
@@ -1670,7 +1670,7 @@
       ],
       "criteriaJa": "糸・布を織る・縫う・染める・繕う場合。",
       "parentId": "subject.plant",
-      "df": 12
+      "df": 11
     },
     {
       "id": "subject.paper",
@@ -2027,7 +2027,7 @@
         "見た目にこだわる"
       ],
       "criteriaJa": "美しさの判断が成果物の価値を決める場合。",
-      "df": 32
+      "df": 31
     },
     {
       "id": "temperament.unflinching",
