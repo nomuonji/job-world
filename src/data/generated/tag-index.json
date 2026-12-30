@@ -92,8 +92,7 @@
     "mountain-rescue",
     "power-line-worker",
     "rope-access-technician",
-    "stunt-person",
-    "wind-turbine-technician"
+    "stunt-person"
   ],
   "action.cook": [
     "bread-baker",
@@ -591,7 +590,6 @@
     "swordsmith",
     "tugboat-captain",
     "underwater-welder",
-    "wind-turbine-technician",
     "zookeeper"
   ],
   "condition.few-practitioners": [
@@ -916,8 +914,7 @@
     "jockey",
     "long-haul-truck-driver",
     "power-line-worker",
-    "tugboat-captain",
-    "wind-turbine-technician"
+    "tugboat-captain"
   ],
   "industry.aerospace": [
     "air-traffic-controller",
@@ -1134,8 +1131,7 @@
     "stunt-person",
     "tugboat-captain",
     "underwater-welder",
-    "washi-papermaker",
-    "wind-turbine-technician"
+    "washi-papermaker"
   ],
   "sense.color": [
     "animator",
@@ -1339,8 +1335,7 @@
     "veterinarian",
     "voice-actor",
     "wedding-planner",
-    "wildlife-rehabilitator",
-    "wind-turbine-technician"
+    "wildlife-rehabilitator"
   ],
   "sense.night-vision": [
     "ama-diver",
@@ -1514,8 +1509,7 @@
     "train-driver",
     "tugboat-captain",
     "typeface-designer",
-    "wig-maker",
-    "wind-turbine-technician"
+    "wig-maker"
   ],
   "setting.after-people": [
     "detective",
@@ -1752,8 +1746,7 @@
     "pearl-culturist",
     "salt-maker",
     "tugboat-captain",
-    "underwater-welder",
-    "wind-turbine-technician"
+    "underwater-welder"
   ],
   "setting.ship": [
     "cargo-handler",
@@ -2152,8 +2145,7 @@
     "sword-polisher",
     "swordsmith",
     "underwater-welder",
-    "wig-maker",
-    "wind-turbine-technician"
+    "wig-maker"
   ],
   "subject.microbe": [
     "bread-baker",
@@ -2763,7 +2755,6 @@
     "sumo-referee",
     "underwater-welder",
     "veterinarian",
-    "wildlife-rehabilitator",
-    "wind-turbine-technician"
+    "wildlife-rehabilitator"
   ]
 }
