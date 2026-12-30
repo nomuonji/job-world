@@ -117,33 +117,25 @@
       "nameJa": "風力発電技術者",
       "nameEn": "Wind Turbine Technician",
       "aliasesJa": [
-        "風車メンテナンス",
-        "洋上風力技術者"
+        "風車メンテナンス技術者",
+        "風力発電設備保守技術者"
       ],
       "kanaJa": "ふうりょくはつでんぎじゅつしゃ",
       "emoji": "🌬️",
-      "summaryJa": "海や山の風車に登り、回り続ける機械を整える。",
-      "descriptionJa": "風力発電の風車を点検・修理する職。風車は数十メートルの高さにあり、内部の階段を登って装置を点検する。海の上にある風車は船で渡り、天候を見て作業日を決める。風車は常に風を受けて動いているため、ブレードの劣化や軸の状態を定期的に確認する。点検の記録は風車ごとに残され、部品の交換時期の管理に使われる。海の上で作業する場合は、風と波の状況を見て作業を続けるか判断する。",
-      "surpriseJa": "風車の点検は地上からではなく、風車の内部の階段を上って行う。洋上の風車へは船で渡るため、海の天候が作業の可否を決める。",
-      "howToBecomeJa": "風力発電のメンテナンス会社に就職し、高所作業の訓練と資格を取得する。",
+      "summaryJa": "運転状況と現場の点検結果から、風車の保守を進める。",
+      "descriptionJa": "【点検と保守】風力発電設備の状態を調べ、劣化や故障が見つかれば修理や部品交換を行う。現場では高所の装置や羽根を点検することがあり、会社によっては遠隔で運転データを監視する担当もいる。\n\n【停止時間を考える】ユーラスエナジーの例では、定期点検に風車の停止が必要なため、発電量への影響を考えて風の弱い時期に計画する。点検内容や日程は機種と設備ごとに異なる。",
+      "surpriseJa": "点検には風車を止める時間も関わる。運転中の状態は遠隔監視でも把握できる一方、現場での定期点検には停止が必要な場合がある。",
+      "aDayJa": "【陸上作業の一例】Vestasの採用案内では、作業前にチームで内容と安全を確認し、工具や部品を準備して現場へ向かう。強風や雷予報などで作業できない日は、事務所で記録や倉庫の管理を行う例がある。洋上設備ではアクセス船を使う場合もある。",
+      "howToBecomeJa": "風力発電の保守会社やメーカーで、機械・電気の知識と高所作業の安全を学ぶ道がある。Vestasの案内では入社後に安全講習を受け、配属先で先輩と実務を学ぶ。必要な資格や応募条件は担当業務と会社の案内で確認する。",
       "tags": [
         "setting.high-place",
         "setting.outdoors",
-        "setting.sea",
         "subject.machine",
         "subject.energy",
-        "subject.metal",
-        "action.climb",
         "action.restore",
         "action.measure",
-        "sense.balance",
-        "sense.tilt",
-        "sense.hearing",
-        "condition.vehicle-license",
-        "condition.danger",
         "condition.team",
         "temperament.physical",
-        "temperament.unflinching",
         "industry.energy"
       ],
       "rarity": 4,
@@ -151,11 +143,27 @@
       "lifecycle": "emerging",
       "sources": [
         {
-          "titleJa": "日本風力発電協会",
-          "url": "https://jwpa.jp/"
+          "titleJa": "風力発電のメンテナンス",
+          "publisherJa": "厚生労働省 job tag",
+          "url": "https://shigoto.mhlw.go.jp/Occupation/Detail?occupationId=535"
+        },
+        {
+          "titleJa": "風力発電にはなぜメンテナンスが必要？",
+          "publisherJa": "ユーラスエナジーホールディングス",
+          "url": "https://www.eurus-energy.com/mirumiruwakaru/20251120-2592.html"
+        },
+        {
+          "titleJa": "洋上風力発電の運営・メンテナンス",
+          "publisherJa": "ENEOSリニューアブル・エナジー",
+          "url": "https://www.eneos-re.com/business/offshore-wind-power/operation/"
+        },
+        {
+          "titleJa": "風力発電機のメンテナンステクニシャン",
+          "publisherJa": "Vestas",
+          "url": "https://careers.vestas.com/job/Tokyo-%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E4%BF%9D%E5%AE%88%E3%83%BB%E6%95%B4%E5%82%99%E3%83%BB%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E5%AF%BE%E5%BF%9C%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%83%86%E3%82%AF%E3%83%8B%E3%82%B7%E3%83%A3%E3%83%B3-Osak/1459947933"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     }
   ]
 }

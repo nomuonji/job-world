@@ -327,7 +327,7 @@
         "よじ登る"
       ],
       "criteriaJa": "高所へ自力で登ることが作業の前提である場合。",
-      "df": 6
+      "df": 5
     },
     {
       "id": "action.carry",
@@ -626,7 +626,7 @@
         "命がけ"
       ],
       "criteriaJa": "事故が起きれば重篤な結果になる作業を日常的に行う場合。",
-      "df": 27
+      "df": 26
     },
     {
       "id": "condition.peak-season",
@@ -652,7 +652,7 @@
         "潜水士免許"
       ],
       "criteriaJa": "運転・操縦・潜水などの専門免許が業務の前提である場合。",
-      "df": 7
+      "df": 6
     },
     {
       "id": "condition.few-practitioners",
@@ -1027,7 +1027,7 @@
         "聞き分け"
       ],
       "criteriaJa": "音のわずかな差を聞き取ることが判断材料になる場合。",
-      "df": 40
+      "df": 39
     },
     {
       "id": "sense.fingertip",
@@ -1066,7 +1066,7 @@
         "歪み"
       ],
       "criteriaJa": "ミリ単位の傾き・歪みを目で捉えることが要る場合。",
-      "df": 26
+      "df": 25
     },
     {
       "id": "sense.balance",
@@ -1079,7 +1079,7 @@
         "揺れ"
       ],
       "criteriaJa": "不安定な足場や揺れの中で姿勢を保つ必要がある場合。",
-      "df": 24
+      "df": 23
     },
     {
       "id": "sense.stamina",
@@ -1187,7 +1187,7 @@
       ],
       "criteriaJa": "海上または海辺が主たる作業場である場合。",
       "parentId": "setting.outdoors",
-      "df": 11
+      "df": 10
     },
     {
       "id": "setting.underwater",
@@ -1616,7 +1616,7 @@
         "鋼"
       ],
       "criteriaJa": "金属を加工・接合・研磨する場合。",
-      "df": 23
+      "df": 22
     },
     {
       "id": "subject.wood",
@@ -2040,7 +2040,7 @@
         "肝が据わる"
       ],
       "criteriaJa": "多くの人が直視をためらう対象や状況に日常的に向き合う場合。",
-      "df": 29
+      "df": 28
     },
     {
       "id": "temperament.quiet-pride",
