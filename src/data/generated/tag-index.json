@@ -150,8 +150,7 @@
     "taxonomist",
     "tree-doctor",
     "veterinarian",
-    "weather-forecaster",
-    "wildlife-rehabilitator"
+    "weather-forecaster"
   ],
   "action.disassemble": [
     "aircraft-maintenance-engineer",
@@ -561,8 +560,7 @@
     "sewer-pipe-inspector",
     "sommelier",
     "tattoo-artist",
-    "tree-doctor",
-    "wildlife-rehabilitator"
+    "tree-doctor"
   ],
   "condition.danger": [
     "ama-diver",
@@ -626,7 +624,6 @@
     "typeface-designer",
     "washi-papermaker",
     "wig-maker",
-    "wildlife-rehabilitator",
     "winemaker"
   ],
   "condition.freelance": [
@@ -717,8 +714,7 @@
     "medical-examiner",
     "mountain-rescue",
     "power-plant-operator",
-    "veterinarian",
-    "wildlife-rehabilitator"
+    "veterinarian"
   ],
   "condition.peak-season": [
     "animator",
@@ -883,6 +879,7 @@
     "tugboat-captain",
     "underwater-welder",
     "wedding-planner",
+    "wildlife-rehabilitator",
     "wind-turbine-technician",
     "zookeeper"
   ],
@@ -1291,8 +1288,7 @@
     "urushi-lacquerer",
     "veterinarian",
     "washi-papermaker",
-    "wig-maker",
-    "wildlife-rehabilitator"
+    "wig-maker"
   ],
   "sense.hearing": [
     "air-traffic-controller",
@@ -1331,8 +1327,7 @@
     "tree-doctor",
     "veterinarian",
     "voice-actor",
-    "wedding-planner",
-    "wildlife-rehabilitator"
+    "wedding-planner"
   ],
   "sense.night-vision": [
     "ama-diver",
@@ -1372,7 +1367,6 @@
     "sommelier",
     "tea-master",
     "veterinarian",
-    "wildlife-rehabilitator",
     "winemaker",
     "zookeeper"
   ],
@@ -1593,7 +1587,6 @@
     "rice-farmer",
     "sericulturist",
     "veterinarian",
-    "wildlife-rehabilitator",
     "winemaker"
   ],
   "setting.high-place": [
@@ -2000,7 +1993,6 @@
     "sushi-chef",
     "tea-master",
     "wedding-planner",
-    "wildlife-rehabilitator",
     "winemaker"
   ],
   "subject.glass": [
@@ -2287,7 +2279,6 @@
     "estate-cleaner",
     "fire-investigator",
     "sewer-pipe-inspector",
-    "wildlife-rehabilitator",
     "zookeeper"
   ],
   "subject.water": [
@@ -2748,7 +2739,6 @@
     "stunt-person",
     "sumo-referee",
     "underwater-welder",
-    "veterinarian",
-    "wildlife-rehabilitator"
+    "veterinarian"
   ]
 }

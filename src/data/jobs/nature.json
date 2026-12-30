@@ -440,41 +440,53 @@
       ],
       "kanaJa": "やせいどうぶつりはびりてーたー",
       "emoji": "🦉",
-      "summaryJa": "交通事故で傷ついた野生動物を、自然に戻すまで育てる。",
-      "descriptionJa": "怪我をした野生動物を保護し、治療して自然に帰すことを目指す職。動物病院や保護センターで、傷の手当てから餌やり、リハビリまでを担う。野生動物は人に慣らしてはいけないため、できるだけ人との接触を減らして世話する。環境省の指定など、公的な制度のもとで活動する。治療が終わった動物は、自然の中で生きられる力が戻るまで段階的に訓練する。放獣の時期は動物の状態と季節を見て決める。",
-      "surpriseJa": "野生動物のリハビリでは、動物を「なつかせない」ことが大切。人に慣れた動物は自然に帰れないため、餌を与えるときも姿を見せない工夫をする。",
-      "howToBecomeJa": "野生動物の保護センターや動物病院に就職し、救護の経験を積む。獣医師免許が有利な場合も多い。",
+      "summaryJa": "保護された野生動物の世話や、野生復帰に向けた訓練を担う。",
+      "descriptionJa": "【救護施設での役割】傷病鳥獣の状態を観察し、獣医師などと連携しながら飼育や野生復帰に向けた訓練を行う。釧路湿原野生生物保護センターでは、希少鳥類の治療後に使う訓練施設を設け、個体の様子も観察している。\n\n【復帰できるかを考える】動物の状態や生態を踏まえ、関係者が野生に戻せるかを検討する。すべての個体を放すことができるとは限らず、施設や地域の制度によって対応が異なる。",
+      "surpriseJa": "人に慣れすぎないように世話をするのも、野生復帰を目指す活動の一部。弱った野生動物を見つけても、むやみに捕まえると状態を悪化させることがある。まず地域の野生鳥獣の担当窓口に相談する。",
+      "aDayJa": "【施設での一例】飼育中の個体の様子を確認し、世話や施設の清掃を進める。食べ方や動きに変化があれば、担当者や獣医師と共有する。野生復帰に向けた観察では、人への慣れにも注意する。",
+      "howToBecomeJa": "神奈川の「野生動物リハビリテーター」はWRV神奈川支部が認定するボランティアの呼称。講義と実習の受講条件を確認して参加する。施設職員として働く場合は、募集先ごとに職務と応募条件を調べる。野生鳥獣の捕獲には法令上の制限があり、地域の担当窓口への確認が必要。",
       "tags": [
         "setting.outdoors",
         "setting.hospital",
-        "setting.farm",
         "subject.animal",
-        "subject.waste",
-        "subject.food",
         "action.nurture",
         "action.restore",
-        "action.diagnose",
-        "sense.fingertip",
-        "sense.smell",
-        "sense.hearing",
-        "condition.certification",
-        "condition.few-practitioners",
-        "condition.on-call",
         "temperament.repeatable",
         "temperament.quiet-pride",
-        "temperament.unflinching",
-        "industry.nature"
+        "industry.nature",
+        "condition.team"
       ],
       "rarity": 5,
       "familiarity": 1,
       "lifecycle": "emerging",
       "sources": [
         {
-          "titleJa": "環境省 鳥獣保護",
-          "url": "https://www.env.go.jp/"
+          "titleJa": "野生動物リハビリテーター養成講習会",
+          "publisherJa": "WRV神奈川支部",
+          "url": "https://wrv-kanagawa.net/rehabilitator.html"
+        },
+        {
+          "titleJa": "自然環境保全センターの業務概要",
+          "publisherJa": "神奈川県",
+          "url": "https://www.pref.kanagawa.jp/docs/f4y/gyoumushoukai.html"
+        },
+        {
+          "titleJa": "釧路湿原野生生物保護センター",
+          "publisherJa": "環境省",
+          "url": "https://www.env.go.jp/nature/kisho/wildlifecenter/kushiro-shitsugen.html"
+        },
+        {
+          "titleJa": "傷病野生鳥獣保護",
+          "publisherJa": "埼玉県",
+          "url": "https://www.pref.saitama.lg.jp/b0506/k-kikaku/k-yasei.html"
+        },
+        {
+          "titleJa": "捕獲許可制度の概要",
+          "publisherJa": "環境省",
+          "url": "https://www.env.go.jp/nature/choju/capture/capture1.html"
         }
       ],
-      "updatedAt": "2026-08-12"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "zookeeper",
