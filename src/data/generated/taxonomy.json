@@ -522,7 +522,7 @@
         "検定"
       ],
       "criteriaJa": "業界団体などの認定が実質的な参入条件になっている場合。",
-      "df": 23
+      "df": 22
     },
     {
       "id": "condition.apprenticeship",
@@ -600,7 +600,7 @@
         "ひとり"
       ],
       "criteriaJa": "一件の仕事を最初から最後まで一人で担う形式が基本の場合。",
-      "df": 47
+      "df": 46
     },
     {
       "id": "condition.team",
@@ -692,7 +692,7 @@
       ],
       "criteriaJa": "企業に雇用されず、案件ごとに契約して働く形式が主である場合。",
       "parentId": "condition.solo",
-      "df": 14
+      "df": 13
     },
     {
       "id": "condition.on-call",
@@ -1027,7 +1027,7 @@
         "聞き分け"
       ],
       "criteriaJa": "音のわずかな差を聞き取ることが判断材料になる場合。",
-      "df": 36
+      "df": 35
     },
     {
       "id": "sense.fingertip",
