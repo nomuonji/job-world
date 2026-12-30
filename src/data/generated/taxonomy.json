@@ -535,7 +535,7 @@
         "修業"
       ],
       "criteriaJa": "学校ではなく現場の師匠につくことが主な習得経路である場合。",
-      "df": 28
+      "df": 27
     },
     {
       "id": "condition.live-in",
@@ -561,7 +561,7 @@
         "農閑期"
       ],
       "criteriaJa": "働く時期が季節で区切られている場合。",
-      "df": 21
+      "df": 20
     },
     {
       "id": "condition.night-shift",
@@ -665,7 +665,7 @@
         "担い手が少ない"
       ],
       "criteriaJa": "従事者が全国で数十人規模、または後継者難が公に語られている場合。",
-      "df": 32
+      "df": 31
     },
     {
       "id": "condition.public-service",

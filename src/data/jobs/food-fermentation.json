@@ -201,10 +201,11 @@
       ],
       "kanaJa": "かつおぶししょくにん",
       "emoji": "🐟",
-      "summaryJa": "魚に何度もカビを付け、半年かけて石のように乾かす。",
-      "descriptionJa": "鰹を煮て骨を抜き、薪で燻し、乾かして鰹節に仕上げる職人。最上級の本枯節では、燻したあとに専用のカビを繰り返し付けて生やし、そのたびに天日に干す工程を数か月続ける。カビが内部の水分と脂を抜いていくことで、香りが澄み、日持ちする。完成した節は木のように硬く、削らなければ食べられない。",
-      "surpriseJa": "本枯節は世界でも有数の硬さの食品とされる。カビを生やす工程は腐敗ではなく、狙ったカビを付けて他の菌を寄せ付けないための管理でもある。",
-      "howToBecomeJa": "産地の製造元に入り、工程ごとに現場で覚えるのが主な経路。",
+      "summaryJa": "かつおを加工し、荒節や枯節などの鰹節を仕上げる。",
+      "descriptionJa": "【製品による違い】かつおを煮て骨を除き、煙でいぶしながら乾かすと荒節になる。表面を整え、かび付けして熟成させたものが枯節で、かび付けを数回重ねたものは本枯節と呼ばれる。\n\n【香りを確かめる】荒節には煙の香りが残り、枯節には澄んだ香りがある。製品によって風味が異なり、だしを取る料理でも使い分けられる。",
+      "surpriseJa": "鰹節のすべてにかび付けをするわけではない。荒節と枯節の違いは、燻煙後の工程にある。",
+      "aDayJa": "【作業の一例】加工中の節の状態を確かめ、仕上がった節の香りや形を確認する。製造所や製品によって、担当する工程は異なる。",
+      "howToBecomeJa": "【仕事を探す】産地の水産加工会社や鰹節製造所の求人で、製造工程や品質管理など、募集職種が担う範囲を確認する。必要な経験や研修の有無も勤務先に尋ねたい。",
       "tags": [
         "setting.workshop",
         "subject.food",
@@ -214,9 +215,6 @@
         "action.sort",
         "sense.smell",
         "sense.fingertip",
-        "condition.seasonal",
-        "condition.apprenticeship",
-        "condition.few-practitioners",
         "temperament.detail",
         "temperament.repeatable",
         "temperament.planner",
@@ -225,20 +223,20 @@
       "rarity": 5,
       "familiarity": 2,
       "lifecycle": "traditional",
-      "edges": [
-        {
-          "to": "salt-maker",
-          "kind": "supplies",
-          "noteJa": "鰹を煮る工程には塩田職人が作る塩が欠かせない。"
-        }
-      ],
+      "edges": [],
       "sources": [
         {
-          "titleJa": "農林水産省 水産加工",
-          "url": "https://www.maff.go.jp/"
+          "titleJa": "かつお節（かつおぶし）",
+          "publisherJa": "農林水産省 にっぽん伝統食図鑑",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/katuobusi.html"
+        },
+        {
+          "titleJa": "今こそ、おさらい「だし」の基本",
+          "publisherJa": "農林水産省",
+          "url": "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html"
         }
       ],
-      "updatedAt": "2026-08-06"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "koji-maker",
